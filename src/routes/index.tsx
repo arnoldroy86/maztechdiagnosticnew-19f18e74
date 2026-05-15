@@ -378,8 +378,8 @@ function Gallery() {
         />
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
           {gallery.map((src, i) => (
-            <div key={i} className={`relative overflow-hidden rounded-2xl group ${i === 0 ? "lg:row-span-2 lg:col-span-1 aspect-square lg:aspect-auto" : "aspect-[4/3]"}`}>
-              <img src={src} alt={`Maztech work sample ${i + 1}`} loading="lazy" width={800} height={640} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+            <div key={i} className="relative overflow-hidden rounded-2xl group aspect-[4/3]">
+              <img src={src} alt={`Maztech work sample ${i + 1}`} loading="lazy" width={800} height={600} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               <div className="absolute inset-0 bg-gradient-to-t from-brand-blue-deep/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition" />
             </div>
           ))}
