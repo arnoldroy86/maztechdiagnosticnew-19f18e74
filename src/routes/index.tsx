@@ -564,14 +564,13 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid md:grid-cols-4 gap-10">
         <div className="md:col-span-2">
           <div className="flex items-center gap-3">
-            <img src={logo} alt="Maztech" className="h-14 w-14 object-contain" width={56} height={56} />
+            <img src={logo} alt="Maztech" className="h-28 w-28 object-contain" width={112} height={112} />
             <div>
               <div className="font-display font-bold text-xl">Maztech</div>
-              <div className="text-xs text-muted-foreground uppercase tracking-wide">Mazda ECU Solutions</div>
             </div>
           </div>
           <p className="mt-5 text-muted-foreground max-w-md">
-            Nairobi's dedicated Mazda diagnostics workshop dealer-level tools, specialist expertise and honest service.
+            Dedicated Mazda diagnostics workshop dealer-level tools, specialist expertise and honest service.
           </p>
         </div>
         <div>
