@@ -104,9 +104,6 @@ function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         <a href="#top" className="flex items-center gap-3">
           <img src={logo} alt="Maztech logo" className="h-24 w-24 object-contain" width={96} height={96} />
-          <div className="leading-tight">
-            <div className="font-display font-bold text-lg">Maztech</div>
-          </div>
         </a>
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
           <a href="#services" className="hover:text-brand-orange transition">Services</a>
