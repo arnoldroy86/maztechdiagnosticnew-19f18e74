@@ -562,9 +562,6 @@ function Footer() {
         <div className="md:col-span-2">
           <div className="flex items-center gap-3">
             <img src={logo} alt="Maztech" className="h-28 w-28 object-contain" width={112} height={112} />
-            <div>
-              <div className="font-display font-bold text-xl">Maztech</div>
-            </div>
           </div>
           <p className="mt-5 text-muted-foreground max-w-md">
             Dedicated Mazda diagnostics workshop dealer-level tools, specialist expertise and honest service.
