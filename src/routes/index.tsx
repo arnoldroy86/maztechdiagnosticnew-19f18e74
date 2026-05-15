@@ -38,7 +38,7 @@ const services = [
   { icon: ScanLine, title: "Full Advanced System Scan", desc: "Complete vehicle scan across every Mazda control module.", img: svcFullscan },
   { icon: AlertTriangle, title: "Check Engine Diagnosis", desc: "Pinpoint the root cause of every dashboard warning.", img: svcCheckEngine },
   { icon: Wrench, title: "DPF Diagnostics & Regeneration", desc: "Forced regen and DPF health restoration for SkyActiv-D.", img: svcDpf },
-  { icon: ShieldCheck, title: "Pre-Purchase Inspection", desc: "Buy with confidence — full electronic & mechanical report.", img: svcPrepurchase },
+  { icon: ShieldCheck, title: "Pre-Purchase Inspection", desc: "Buy with confidence full electronic & mechanical report.", img: svcPrepurchase },
   { icon: Cpu, title: "Basic Coding & Configuration", desc: "Module coding, key programming and feature activation.", img: svcCoding },
   { icon: BatteryCharging, title: "Battery & i-Stop Analysis", desc: "Deep battery testing and i-Stop system reset & registration.", img: svcBattery },
   { icon: Activity, title: "Live Data Diagnostics", desc: "Real-time sensor monitoring to catch intermittent faults.", img: svcLivedata },
@@ -46,10 +46,10 @@ const services = [
 ];
 
 const advantages = [
-  { icon: Car, title: "Mazda Specialists", desc: "100% focused on Mazda — every model, every system." },
+  { icon: Car, title: "Mazda Specialists", desc: "100% focused on Mazda every model, every system." },
   { icon: Cpu, title: "Dealer-Level Tools", desc: "Genuine OE software and protocols, not generic scanners." },
   { icon: Clock, title: "Fast Turnaround", desc: "Most diagnoses completed within the same visit." },
-  { icon: Award, title: "Transparent Pricing", desc: "Clear quotes upfront — no surprises after the work." },
+  { icon: Award, title: "Transparent Pricing", desc: "Clear quotes upfront no surprises after the work." },
   { icon: HeartHandshake, title: "Honest Advice", desc: "We tell you what's truly needed, nothing more." },
   { icon: ShieldCheck, title: "Workmanship Warranty", desc: "Backed by a guarantee on every job we perform." },
 ];
@@ -70,7 +70,7 @@ const testimonials = [
 const faqs = [
   { q: "Do you work on all Mazda models?", a: "Yes, we service every Mazda model from Mazda 2 and Demio to CX-9, including SkyActiv petrol and diesel variants." },
   { q: "How long does a full diagnostic scan take?", a: "A complete advanced system scan typically takes 45 to 90 minutes depending on the issue." },
-  { q: "Do you offer mobile diagnostic services?", a: "Yes — within Nairobi we can come to your home or office. Bookings can be made via the form or WhatsApp." },
+  { q: "Do you offer mobile diagnostic services?", a: "Yes within Nairobi we can come to your home or office. Bookings can be made via the form or WhatsApp." },
   { q: "Can you regenerate a clogged DPF?", a: "Absolutely. We perform forced regeneration and assess whether the DPF can be restored or needs replacement." },
   { q: "Will clearing fault codes fix my car?", a: "Not always. Codes return if the underlying issue isn't fixed. We diagnose and resolve the cause first." },
   { q: "Do you provide a warranty on your work?", a: "Yes, all diagnostic work and repairs are covered by a workmanship warranty." },
@@ -117,7 +117,7 @@ function Header() {
           <a href="#contact" className="hover:text-brand-orange transition">Contact</a>
         </nav>
         <a href="#request">
-          <Button className="bg-gradient-brand text-white hover:opacity-90 shadow-glow rounded-full px-5">
+          <Button className="bg-brand-orange text-white hover:opacity-90 rounded-full px-5">
             Book a Scan <ArrowRight className="ml-1 h-4 w-4" />
           </Button>
         </a>
@@ -128,7 +128,7 @@ function Header() {
 
 function Hero() {
   return (
-    <section id="top" className="relative bg-hero-glow overflow-hidden">
+    <section id="top" className="relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
         <div>
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 text-xs font-medium text-muted-foreground">
@@ -136,14 +136,14 @@ function Hero() {
             Nairobi's Mazda specialists
           </div>
           <h1 className="mt-6 font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.05]">
-            Precision <span className="text-gradient-brand">Mazda Diagnostics</span> done right the first time.
+            Precision Mazda Diagnostics done right the first time.
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl">
-            From check engine lights to DPF regeneration and ECU coding — we restore your Mazda with dealer-level tools and honest advice.
+            From check engine lights to DPF regeneration and ECU coding we restore your Mazda with dealer-level tools and honest advice.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#request">
-              <Button size="lg" className="bg-gradient-brand text-white rounded-full px-8 shadow-glow hover:opacity-90">
+              <Button size="lg" className="bg-brand-orange text-white rounded-full px-8 hover:opacity-90">
                 Request Service <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
             </a>
@@ -156,7 +156,7 @@ function Hero() {
           <div className="mt-10 grid grid-cols-3 gap-6 max-w-md">
             {[
               { n: "10+", l: "Years Mazda focus" },
-              { n: "2,500+", l: "Cars diagnosed" },
+              { n: "1,500+", l: "Cars diagnosed" },
               { n: "4.9★", l: "Customer rating" },
             ].map((s) => (
               <div key={s.l}>
@@ -167,7 +167,7 @@ function Hero() {
           </div>
         </div>
         <div className="relative">
-          <div className="absolute -inset-6 bg-gradient-brand opacity-20 blur-3xl rounded-full" />
+          <div className="absolute -inset-6 bg-brand-orange opacity-20 blur-3xl rounded-full" />
           <img
             src={heroImg}
             alt="Mazda diagnostic scan in workshop"
@@ -206,7 +206,7 @@ function About() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
         <div className="relative">
           <img src={aboutImg} alt="Maztech specialists working on a Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
-          <div className="absolute -bottom-6 -right-6 bg-gradient-brand text-white rounded-2xl px-6 py-5 shadow-glow hidden sm:block">
+          <div className="absolute -bottom-6 -right-6 bg-brand-orange text-white rounded-2xl px-6 py-5 hidden sm:block">
             <div className="text-3xl font-bold">10+ yrs</div>
             <div className="text-sm opacity-90">Mazda expertise</div>
           </div>
@@ -214,13 +214,13 @@ function About() {
         <div>
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">About Us</div>
           <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
-            We live and breathe <span className="text-gradient-brand">Mazda</span>.
+            We live and breathe Mazda.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
             Maztech is Nairobi's dedicated Mazda diagnostics workshop. We combine genuine OE-level tooling with a deep specialist focus on SkyActiv engines, i-Stop systems, ECU coding and DPF restoration.
           </p>
           <p className="mt-4 text-muted-foreground">
-            Our mission is simple — give Mazda owners in Kenya straight answers, accurate diagnoses, and lasting fixes, all backed by a workmanship guarantee.
+            Our mission is simple give Mazda owners in Kenya straight answers, accurate diagnoses, and lasting fixes, all backed by a workmanship guarantee.
           </p>
           <ul className="mt-8 space-y-3">
             {["Dealer-level diagnostic equipment", "Mazda-trained specialists", "Workshop & mobile coverage in Nairobi", "Transparent pricing on every job"].map((b) => (
@@ -242,7 +242,7 @@ function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Our Services"
-          title={<>Comprehensive <span className="text-gradient-brand">Mazda diagnostics</span></>}
+          title={<>Comprehensive Mazda diagnostics</>}
           desc="Specialist services covering every electronic and mechanical system in your Mazda."
         />
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -252,7 +252,7 @@ function Services() {
               <div key={s.title} className="group bg-card rounded-2xl overflow-hidden border border-border hover:shadow-elegant transition-all hover:-translate-y-1">
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <img src={s.img} alt={s.title} loading="lazy" width={800} height={640} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                  <div className="absolute top-3 left-3 h-10 w-10 rounded-xl bg-gradient-brand flex items-center justify-center shadow-glow">
+                  <div className="absolute top-3 left-3 h-10 w-10 rounded-xl bg-brand-orange flex items-center justify-center">
                     <Icon className="h-5 w-5 text-white" />
                   </div>
                 </div>
@@ -279,10 +279,10 @@ function Advantage() {
         <div className="order-1 lg:order-2">
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Our Advantage</div>
           <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
-            Why Mazda owners <span className="text-gradient-brand">choose us</span>
+            Why Mazda owners choose us
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
-            We're not a general garage that happens to work on Mazdas — we're Mazda specialists from the ground up.
+            We're not a general garage that happens to work on Mazdas we're Mazda specialists from the ground up.
           </p>
           <div className="mt-8 grid sm:grid-cols-2 gap-5">
             {advantages.map((a) => {
@@ -315,7 +315,7 @@ function MobileServices() {
             <Truck className="h-4 w-4" /> On-site service
           </div>
           <h2 className="mt-4 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
-            Mobile Mazda <span className="text-gradient-brand">diagnostics</span> — we come to you.
+            Mobile Mazda diagnostics we come to you.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
             Stuck at home or the office? Our mobile team brings full ECU diagnostic capability directly to your driveway anywhere in Nairobi and surrounding areas.
@@ -334,7 +334,7 @@ function MobileServices() {
             ))}
           </ul>
           <a href="#request" className="inline-block mt-8">
-            <Button className="bg-gradient-brand text-white rounded-full px-7 shadow-glow hover:opacity-90">
+            <Button className="bg-brand-orange text-white rounded-full px-7 hover:opacity-90">
               Book Mobile Visit <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
           </a>
@@ -353,13 +353,13 @@ function Models() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Coverage"
-          title={<>All <span className="text-gradient-brand">Mazda models</span> covered</>}
-          desc="From compact city runners to full-size SUVs — petrol, diesel and SkyActiv variants."
+          title={<>All Mazda models covered</>}
+          desc="From compact city runners to full-size SUVs petrol, diesel and SkyActiv variants."
         />
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5">
           {models.map((m) => (
-            <div key={m} className="group aspect-square rounded-2xl border border-border bg-card flex flex-col items-center justify-center gap-3 hover:border-brand-orange hover:shadow-glow transition-all">
-              <div className="h-14 w-14 rounded-full bg-gradient-brand flex items-center justify-center shadow-glow group-hover:scale-110 transition">
+            <div key={m} className="group aspect-square rounded-2xl border border-border bg-card flex flex-col items-center justify-center gap-3 hover:border-brand-orange hover:transition-all">
+              <div className="h-14 w-14 rounded-full bg-brand-orange flex items-center justify-center group-hover:scale-110 transition">
                 <Car className="h-7 w-7 text-white" />
               </div>
               <div className="font-display font-bold text-lg text-brand-blue-deep">{m}</div>
@@ -377,8 +377,8 @@ function Gallery() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Our Work"
-          title={<>Discover our <span className="text-gradient-brand">workshop</span></>}
-          desc="A glimpse inside Maztech — Mazdas serviced, diagnosed and back on the road."
+          title={<>Discover our workshop</>}
+          desc="A glimpse inside Maztech Mazdas serviced, diagnosed and back on the road."
         />
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
           {gallery.map((src, i) => (
@@ -399,7 +399,7 @@ function Testimonials() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Testimonials"
-          title={<>Trusted by Mazda owners across <span className="text-gradient-brand">Kenya</span></>}
+          title={<>Trusted by Mazda owners across Kenya</>}
         />
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {testimonials.map((t) => (
@@ -411,7 +411,7 @@ function Testimonials() {
               </div>
               <p className="text-foreground/90 leading-relaxed">&ldquo;{t.text}&rdquo;</p>
               <div className="mt-5 pt-5 border-t border-border flex items-center gap-3">
-                <div className="h-10 w-10 rounded-full bg-gradient-brand text-white flex items-center justify-center font-bold">
+                <div className="h-10 w-10 rounded-full bg-brand-orange text-white flex items-center justify-center font-bold">
                   {t.name.split(" ")[0]}
                 </div>
                 <div>
@@ -435,11 +435,11 @@ function RequestForm() {
     setTimeout(() => {
       setSubmitting(false);
       (e.target as HTMLFormElement).reset();
-      toast.success("Request received — we'll call you back shortly!");
+      toast.success("Request received we'll call you back shortly!");
     }, 800);
   };
   return (
-    <section id="request" className="py-20 lg:py-28 bg-gradient-brand">
+    <section id="request" className="py-20 lg:py-28 bg-brand-orange">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-card rounded-3xl shadow-elegant p-8 sm:p-12 grid lg:grid-cols-2 gap-10">
           <div>
@@ -462,7 +462,7 @@ function RequestForm() {
             <Input required name="model" placeholder="Mazda model & year (e.g. CX-5 2017)" maxLength={80} />
             <Input name="email" type="email" placeholder="Email (optional)" maxLength={120} />
             <Textarea required name="message" placeholder="Briefly describe the issue" rows={4} maxLength={500} />
-            <Button type="submit" disabled={submitting} className="w-full bg-gradient-brand text-white rounded-full h-12 shadow-glow hover:opacity-90">
+            <Button type="submit" disabled={submitting} className="w-full bg-brand-orange text-white rounded-full h-12 hover:opacity-90">
               {submitting ? "Sending..." : (<>Send Request <Send className="ml-2 h-4 w-4" /></>)}
             </Button>
           </form>
@@ -479,7 +479,7 @@ function Faq() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="FAQ"
-          title={<>Frequently asked <span className="text-gradient-brand">questions</span></>}
+          title={<>Frequently asked questions</>}
         />
         <div className="space-y-3">
           {faqs.map((f, i) => {
@@ -491,7 +491,7 @@ function Faq() {
                   className="w-full flex items-center justify-between gap-4 text-left p-5 hover:bg-secondary/50 transition"
                 >
                   <span className="font-semibold">{f.q}</span>
-                  <span className="h-8 w-8 rounded-full bg-gradient-brand text-white flex items-center justify-center shrink-0">
+                  <span className="h-8 w-8 rounded-full bg-brand-orange text-white flex items-center justify-center shrink-0">
                     {isOpen ? <Minus className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
                   </span>
                 </button>
@@ -515,14 +515,14 @@ function Support() {
         <div>
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Talk to Support</div>
           <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
-            Real humans, <span className="text-gradient-brand">real answers</span>.
+            Real humans, real answers.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
-            Have a question about your Mazda? Our friendly support team is ready to help — by phone, WhatsApp or email during working hours.
+            Have a question about your Mazda? Our friendly support team is ready to help by phone, WhatsApp or email during working hours.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="tel:+254740570038">
-              <Button className="bg-gradient-brand text-white rounded-full px-7 shadow-glow hover:opacity-90">
+              <Button className="bg-brand-orange text-white rounded-full px-7 hover:opacity-90">
                 <Phone className="mr-2 h-4 w-4" /> Call Support
               </Button>
             </a>
@@ -550,7 +550,7 @@ function Contacts() {
           const Icon = c.icon;
           return (
             <a key={c.title} href={c.href} className="group bg-card border border-border rounded-2xl p-7 hover:shadow-elegant hover:-translate-y-1 transition-all">
-              <div className="h-12 w-12 rounded-xl bg-gradient-brand flex items-center justify-center shadow-glow mb-4 group-hover:scale-110 transition">
+              <div className="h-12 w-12 rounded-xl bg-brand-orange flex items-center justify-center mb-4 group-hover:scale-110 transition">
                 <Icon className="h-6 w-6 text-white" />
               </div>
               <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">{c.title}</div>
@@ -576,7 +576,7 @@ function Footer() {
             </div>
           </div>
           <p className="mt-5 text-muted-foreground max-w-md">
-            Nairobi's dedicated Mazda diagnostics workshop — dealer-level tools, specialist expertise and honest service.
+            Nairobi's dedicated Mazda diagnostics workshop dealer-level tools, specialist expertise and honest service.
           </p>
         </div>
         <div>
@@ -598,7 +598,7 @@ function Footer() {
         </div>
       </div>
       <div className="border-t border-border py-5 text-center text-xs text-muted-foreground">
-        © {new Date().getFullYear()} Maztech — Mazda ECU Solutions. All rights reserved.
+        © {new Date().getFullYear()} Maztech Mazda ECU Solutions. All rights reserved.
       </div>
     </footer>
   );
