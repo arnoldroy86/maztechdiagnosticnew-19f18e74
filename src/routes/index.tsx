@@ -587,7 +587,7 @@ function Footer() {
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li>+254 740 570 038</li>
             <li>support@maztech.co.ke</li>
-            <li>Mountain View Mall,<br />Waiyaki Way, Nairobi</li>
+            <li>Mountain View Mall,<br />Waiyaki Way</li>
           </ul>
         </div>
       </div>
