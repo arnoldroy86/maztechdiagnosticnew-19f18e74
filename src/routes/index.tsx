@@ -103,10 +103,9 @@ function Header() {
     <header className="sticky top-0 z-40 backdrop-blur-md bg-background/85 border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         <a href="#top" className="flex items-center gap-3">
-          <img src={logo} alt="Maztech logo" className="h-12 w-12 object-contain" width={48} height={48} />
+          <img src={logo} alt="Maztech logo" className="h-24 w-24 object-contain" width={96} height={96} />
           <div className="leading-tight">
             <div className="font-display font-bold text-lg">Maztech</div>
-            <div className="text-[11px] text-muted-foreground tracking-wide uppercase">Mazda ECU Solutions</div>
           </div>
         </a>
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
@@ -565,14 +564,13 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid md:grid-cols-4 gap-10">
         <div className="md:col-span-2">
           <div className="flex items-center gap-3">
-            <img src={logo} alt="Maztech" className="h-14 w-14 object-contain" width={56} height={56} />
+            <img src={logo} alt="Maztech" className="h-28 w-28 object-contain" width={112} height={112} />
             <div>
               <div className="font-display font-bold text-xl">Maztech</div>
-              <div className="text-xs text-muted-foreground uppercase tracking-wide">Mazda ECU Solutions</div>
             </div>
           </div>
           <p className="mt-5 text-muted-foreground max-w-md">
-            Nairobi's dedicated Mazda diagnostics workshop dealer-level tools, specialist expertise and honest service.
+            Dedicated Mazda diagnostics workshop dealer-level tools, specialist expertise and honest service.
           </p>
         </div>
         <div>
@@ -589,7 +587,7 @@ function Footer() {
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li>+254 740 570 038</li>
             <li>support@maztech.co.ke</li>
-            <li>Mountain View Mall,<br />Waiyaki Way, Nairobi</li>
+            <li>Mountain View Mall,<br />Waiyaki Way</li>
           </ul>
         </div>
       </div>
