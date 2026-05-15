@@ -196,17 +196,17 @@ function About() {
   return (
     <section id="about" className="py-20 lg:py-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
-        <div className="relative">
+        <div className="relative order-2 lg:order-1">
           <img src={aboutImg} alt="Maztech specialists working on a Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
           <div className="absolute -bottom-6 -right-6 bg-brand-orange text-white rounded-2xl px-6 py-5 hidden sm:block">
             <div className="text-3xl font-bold">10+ yrs</div>
             <div className="text-sm opacity-90">Mazda expertise</div>
           </div>
         </div>
-        <div>
+        <div className="order-1 lg:order-2">
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">About Us</div>
           <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
-            We live and breathe Mazda.
+            Mazda solutions you can trust.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
             Maztech is Nairobi's dedicated Mazda diagnostics workshop. We combine genuine OE-level tooling with a deep specialist focus on SkyActiv engines, i-Stop systems, ECU coding and DPF restoration.
