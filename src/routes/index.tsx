@@ -103,10 +103,9 @@ function Header() {
     <header className="sticky top-0 z-40 backdrop-blur-md bg-background/85 border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         <a href="#top" className="flex items-center gap-3">
-          <img src={logo} alt="Maztech logo" className="h-12 w-12 object-contain" width={48} height={48} />
+          <img src={logo} alt="Maztech logo" className="h-24 w-24 object-contain" width={96} height={96} />
           <div className="leading-tight">
             <div className="font-display font-bold text-lg">Maztech</div>
-            <div className="text-[11px] text-muted-foreground tracking-wide uppercase">Mazda ECU Solutions</div>
           </div>
         </a>
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
