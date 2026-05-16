@@ -128,7 +128,7 @@ function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
         <div>
           <h1 className="mt-2 font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.05] text-foreground">
-            Precision Mazda Diagnostics done right the first time.
+            Precision Mazda Diagnostics done right.
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl">
             From check engine lights to DPF regeneration and ECU coding we restore your Mazda with dealer-level tools and honest advice.
