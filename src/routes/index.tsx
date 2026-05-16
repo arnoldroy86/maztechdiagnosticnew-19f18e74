@@ -94,6 +94,7 @@ function Landing() {
       <Support />
       <Contacts />
       <Footer />
+      <WhatsAppWidget />
     </div>
   );
 }
