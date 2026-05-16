@@ -11,7 +11,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 import { Toaster } from "@/components/ui/sonner";
 
-import logo from "@/assets/mazda-logo.png";
+import logo from "@/assets/maztech-logo.png";
 import heroImg from "@/assets/hero-diagnostics.jpg";
 import aboutImg from "@/assets/about.jpg";
 import advantageImg from "@/assets/advantage.jpg";
