@@ -496,13 +496,13 @@ function Support() {
   return (
     <section className="py-20 lg:py-28 bg-secondary/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
-        <div className="relative">
+        <div className="relative max-w-sm mx-auto lg:max-w-md">
           <img src={supportImg} alt="Maztech support agent" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div>
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Talk to Support</div>
           <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
-            Real humans, real answers.
+            Let us help you.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
             Have a question about your Mazda? Our friendly support team is ready to help by phone, WhatsApp or email during working hours.
