@@ -31,6 +31,7 @@ import gal3 from "@/assets/gal3.jpg";
 import gal4 from "@/assets/gal4.jpg";
 import gal5 from "@/assets/gal5.jpg";
 import gal6 from "@/assets/gal6.jpg";
+import mazdaModels from "@/assets/mazda-models.png";
 
 export const Route = createFileRoute("/")({ component: Landing });
 
@@ -349,15 +350,8 @@ function Models() {
           title={<>All Mazda models covered</>}
           desc="From compact city runners to full-size SUVs petrol, diesel and SkyActiv variants."
         />
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5">
-          {models.map((m) => (
-            <div key={m} className="group aspect-square rounded-2xl border border-border bg-card flex flex-col items-center justify-center gap-3 hover:border-brand-orange hover:transition-all">
-              <div className="h-14 w-14 rounded-full bg-brand-orange flex items-center justify-center group-hover:scale-110 transition">
-                <Car className="h-7 w-7 text-white" />
-              </div>
-              <div className="font-display font-bold text-lg text-brand-blue-deep">{m}</div>
-            </div>
-          ))}
+        <div className="mt-8 flex justify-center">
+          <img src={mazdaModels} alt="Mazda models covered including CX-3, CX-5, Mazda 6, Demio and Atenza" className="max-w-full h-auto" loading="lazy" />
         </div>
       </div>
     </section>
