@@ -13,8 +13,8 @@ import { Toaster } from "@/components/ui/sonner";
 
 import logo from "@/assets/maztech-logo.png";
 import heroImg from "@/assets/hero-diagnostics.jpg";
-import aboutImg from "@/assets/about.jpg";
-import advantageImg from "@/assets/advantage.jpg";
+import aboutImg from "@/assets/about-trust.jpg";
+import advantageImg from "@/assets/advantage-owners.jpg";
 import mobileImg from "@/assets/mobile.jpg";
 import supportImg from "@/assets/support.jpg";
 import svcFullscan from "@/assets/svc-fullscan.jpg";
