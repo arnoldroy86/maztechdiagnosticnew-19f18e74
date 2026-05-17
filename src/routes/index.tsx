@@ -309,7 +309,7 @@ function MobileServices() {
             <Truck className="h-4 w-4" /> On-site service
           </div>
           <h2 className="mt-4 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
-            Mobile Mazda diagnostics we come to you.
+            Mobile Mazda diagnostics.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
             Stuck at home or the office? Our mobile team brings full ECU diagnostic capability directly to your driveway anywhere in Nairobi and surrounding areas.
