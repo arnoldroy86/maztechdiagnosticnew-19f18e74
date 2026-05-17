@@ -165,8 +165,8 @@ function Hero() {
           <img
             src={heroImg}
             alt="Mazda diagnostic scan in workshop"
-            width={1280}
-            height={1024}
+            width={1200}
+            height={1200}
             className="relative rounded-3xl shadow-elegant w-full h-auto object-cover"
           />
           <div className="absolute -bottom-6 -left-6 bg-card rounded-2xl shadow-elegant p-4 border border-border hidden sm:flex items-center gap-3">
