@@ -200,10 +200,6 @@ function About() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
         <div className="relative order-2 lg:order-1">
           <img src={aboutImg} alt="Maztech specialists working on a Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
-          <div className="absolute -bottom-6 -right-6 bg-brand-orange text-white rounded-2xl px-6 py-5 hidden sm:block">
-            <div className="text-3xl font-bold">10+ yrs</div>
-            <div className="text-sm opacity-90">Mazda expertise</div>
-          </div>
         </div>
         <div className="order-1 lg:order-2">
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">About Us</div>
@@ -334,7 +330,7 @@ function MobileServices() {
           </a>
         </div>
         <div className="relative">
-          <img src={mobileImg} alt="Maztech mobile diagnostic van at customer location" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
+          <img src={mobileImg} alt="Maztech mobile diagnostic session inside customer's Mazda" loading="lazy" width={1200} height={1200} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
       </div>
     </section>
