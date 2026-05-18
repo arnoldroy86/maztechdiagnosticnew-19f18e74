@@ -43,7 +43,7 @@ const services = [
   { icon: Cpu, title: "Basic Coding & Configuration", desc: "Module coding, key programming and feature activation.", img: svcCoding },
   { icon: BatteryCharging, title: "Battery & i-Stop Analysis", desc: "Deep battery testing and i-Stop system reset & registration.", img: svcBattery },
   { icon: Activity, title: "Live Data Diagnostics", desc: "Real-time sensor monitoring to catch intermittent faults.", img: svcLivedata },
-  { icon: Gauge, title: "Fault Code Interpretation & Clearing", desc: "Accurate DTC reading, interpretation and safe clearing.", img: svcFault },
+  { icon: Gauge, title: "Fault Interpretation & Clearing", desc: "Accurate DTC reading, interpretation and safe clearing.", img: svcFault },
 ];
 
 const advantages = [
