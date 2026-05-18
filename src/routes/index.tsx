@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import {
   Phone, MapPin, Mail, ArrowRight, CheckCircle2, ShieldCheck, Wrench,
@@ -112,7 +112,7 @@ function Header() {
           <a href="#about" className="hover:text-brand-orange transition">About</a>
           <a href="#gallery" className="hover:text-brand-orange transition">Work</a>
           <a href="#faq" className="hover:text-brand-orange transition">FAQ</a>
-          <a href="#contact" className="hover:text-brand-orange transition">Contact</a>
+          <Link to="/contact" className="hover:text-brand-orange transition">Contact</Link>
         </nav>
         <a href="#request">
           <Button className="bg-brand-orange text-white hover:opacity-90 rounded-full px-5">
