@@ -43,7 +43,7 @@ const services = [
   { icon: Cpu, title: "Basic Coding & Configuration", desc: "Module coding, key programming and feature activation.", img: svcCoding },
   { icon: BatteryCharging, title: "Battery & i-Stop Analysis", desc: "Deep battery testing and i-Stop system reset & registration.", img: svcBattery },
   { icon: Activity, title: "Live Data Diagnostics", desc: "Real-time sensor monitoring to catch intermittent faults.", img: svcLivedata },
-  { icon: Gauge, title: "Fault Code Interpretation & Clearing", desc: "Accurate DTC reading, interpretation and safe clearing.", img: svcFault },
+  { icon: Gauge, title: "Fault Interpretation & Clearing", desc: "Accurate DTC reading, interpretation and safe clearing.", img: svcFault },
 ];
 
 const advantages = [
@@ -204,7 +204,7 @@ function About() {
         <div className="order-1 lg:order-2">
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">About Us</div>
           <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
-            Mazda solutions you can trust.
+            Solutions you can trust.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
             Maztech is Nairobi's dedicated Mazda diagnostics workshop. We combine genuine OE-level tooling with a deep specialist focus on SkyActiv engines, i-Stop systems, ECU coding and DPF restoration.
@@ -232,7 +232,7 @@ function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Our Services"
-          title={<>Comprehensive Mazda diagnostics</>}
+          title={<>Comprehensive diagnostics</>}
           desc="Specialist services covering every electronic and mechanical system in your Mazda."
         />
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -305,14 +305,14 @@ function MobileServices() {
             <Truck className="h-4 w-4" /> On-site service
           </div>
           <h2 className="mt-4 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
-            Mobile Mazda diagnostics.
+            Mobile diagnostics.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
-            Stuck at home or the office? Our mobile team brings full ECU diagnostic capability directly to your driveway anywhere in Nairobi and surrounding areas.
+            Stuck at home or the office? Our mobile team brings full diagnostic capability directly to your driveway and surrounding areas.
           </p>
           <ul className="mt-8 space-y-3">
             {[
-              "Same-day appointments across Nairobi",
+              "Same-day appointments available",
               "Full advanced scans on-site",
               "Battery testing & i-Stop registration",
               "Transparent quote before any work",
@@ -382,7 +382,7 @@ function Testimonials() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Testimonials"
-          title={<>Trusted by Mazda owners across Kenya</>}
+          title={<>Trusted by owners across Kenya</>}
         />
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {testimonials.map((t) => (
