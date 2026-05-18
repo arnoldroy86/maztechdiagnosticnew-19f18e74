@@ -204,7 +204,7 @@ function About() {
         <div className="order-1 lg:order-2">
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">About Us</div>
           <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
-            Mazda solutions you can trust.
+            Solutions you can trust.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
             Maztech is Nairobi's dedicated Mazda diagnostics workshop. We combine genuine OE-level tooling with a deep specialist focus on SkyActiv engines, i-Stop systems, ECU coding and DPF restoration.
