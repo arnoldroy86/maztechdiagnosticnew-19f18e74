@@ -32,6 +32,9 @@ import gal4 from "@/assets/gal4.jpg";
 import gal5 from "@/assets/gal5.jpg";
 import gal6 from "@/assets/gal6.jpg";
 import mazdaModels from "@/assets/mazda-models.png";
+import svcRepair from "@/assets/svc-repair.jpg";
+import svcBodyworks from "@/assets/svc-bodyworks.jpg";
+import svcGeneral from "@/assets/svc-service.jpg";
 
 export const Route = createFileRoute("/")({ component: Landing });
 
@@ -44,6 +47,9 @@ const services = [
   { icon: BatteryCharging, title: "Battery & i-Stop Analysis", desc: "Deep battery testing and i-Stop system reset & registration.", img: svcBattery },
   { icon: Activity, title: "Live Data Diagnostics", desc: "Real-time sensor monitoring to catch intermittent faults.", img: svcLivedata },
   { icon: Gauge, title: "Fault Interpretation & Clearing", desc: "Accurate DTC reading, interpretation and safe clearing.", img: svcFault },
+  { icon: Wrench, title: "Mechanical Repair", desc: "Engine, suspension, brakes and transmission repairs done right.", img: svcRepair },
+  { icon: Car, title: "Bodyworks", desc: "Panel beating, dent removal and professional spray painting.", img: svcBodyworks },
+  { icon: Clock, title: "Routine Service", desc: "Oil, filters and full scheduled servicing with genuine parts.", img: svcGeneral },
 ];
 
 const advantages = [
