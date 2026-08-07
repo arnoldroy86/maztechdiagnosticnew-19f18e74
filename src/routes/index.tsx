@@ -130,7 +130,7 @@ function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
         <div>
           <h1 className="mt-2 font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.05] text-foreground">
-            Precision Mazda Diagnostics done right.
+            Precision Mazda Diagnostics, Repair & Service done right.
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl">
             From check engine lights to DPF regeneration and ECU coding we restore your Mazda with dealer-level tools and honest advice.
@@ -232,8 +232,8 @@ function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Our Services"
-          title={<>Comprehensive diagnostics</>}
-          desc="Specialist services covering every electronic and mechanical system in your Mazda."
+          title={<>Diagnostics, Repair, Bodyworks & Service</>}
+          desc="Specialist care covering every electronic, mechanical and body system in your Mazda."
         />
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {services.map((s) => {
