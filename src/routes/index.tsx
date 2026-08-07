@@ -136,10 +136,10 @@ function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
         <div>
           <h1 className="mt-2 font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.05] text-foreground">
-            Precision Mazda Diagnostics, Repair & Service done right.
+            Precision Mazda Diagnostics, Service & Repair.
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl">
-            From check engine lights to DPF regeneration and ECU coding we restore your Mazda with dealer-level tools and honest advice.
+            From check engine lights to DPF regeneration, we restore your Mazda with dealer-level tools and honest advice.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#request">
@@ -152,18 +152,6 @@ function Hero() {
                 <Phone className="mr-2 h-4 w-4" /> +254 740 570 038
               </Button>
             </a>
-          </div>
-          <div className="mt-10 grid grid-cols-3 gap-6 max-w-md">
-            {[
-              { n: "10+", l: "Years Mazda focus" },
-              { n: "1,500+", l: "Cars diagnosed" },
-              { n: "4.9★", l: "Customer rating" },
-            ].map((s) => (
-              <div key={s.l}>
-                <div className="text-2xl font-bold text-brand-blue-deep">{s.n}</div>
-                <div className="text-xs text-muted-foreground mt-1">{s.l}</div>
-              </div>
-            ))}
           </div>
         </div>
         <div className="relative">
