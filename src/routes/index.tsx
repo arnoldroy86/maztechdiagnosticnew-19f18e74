@@ -11,7 +11,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 import { Toaster } from "@/components/ui/sonner";
 
-import logo from "@/assets/maztech-logo.png";
+import logo from "@/assets/mac-logo.png";
 import heroImg from "@/assets/hero-diagnostics.jpg";
 import aboutImg from "@/assets/about-trust.jpg";
 import advantageImg from "@/assets/advantage-owners.jpg";
@@ -32,6 +32,9 @@ import gal4 from "@/assets/gal4.jpg";
 import gal5 from "@/assets/gal5.jpg";
 import gal6 from "@/assets/gal6.jpg";
 import mazdaModels from "@/assets/mazda-models.png";
+import svcRepair from "@/assets/svc-repair.jpg";
+import svcBodyworks from "@/assets/svc-bodyworks.jpg";
+import svcGeneral from "@/assets/svc-service.jpg";
 
 export const Route = createFileRoute("/")({ component: Landing });
 
@@ -44,6 +47,9 @@ const services = [
   { icon: BatteryCharging, title: "Battery & i-Stop Analysis", desc: "Deep battery testing and i-Stop system reset & registration.", img: svcBattery },
   { icon: Activity, title: "Live Data Diagnostics", desc: "Real-time sensor monitoring to catch intermittent faults.", img: svcLivedata },
   { icon: Gauge, title: "Fault Interpretation & Clearing", desc: "Accurate DTC reading, interpretation and safe clearing.", img: svcFault },
+  { icon: Wrench, title: "Mechanical Repair", desc: "Engine, suspension, brakes and transmission repairs done right.", img: svcRepair },
+  { icon: Car, title: "Bodyworks", desc: "Panel beating, dent removal and professional spray painting.", img: svcBodyworks },
+  { icon: Clock, title: "Routine Service", desc: "Oil, filters and full scheduled servicing with genuine parts.", img: svcGeneral },
 ];
 
 const advantages = [
@@ -60,7 +66,7 @@ const models = ["Mazda 2", "Mazda 3", "Mazda 6", "CX-3", "CX-5", "CX-9"];
 const gallery = [gal1, gal2, gal3, gal4, gal5, gal6];
 
 const testimonials = [
-  { name: "J. Mwangi", text: "Maztech diagnosed an i-Stop issue three other garages had missed on my CX-5. Quick, professional and fair pricing.", rating: 5 },
+  { name: "J. Mwangi", text: "Mazda Auto Center diagnosed an i-Stop issue three other garages had missed on my CX-5. Quick, professional and fair pricing.", rating: 5 },
   { name: "A. Wanjiku", text: "DPF regeneration on my Mazda 6 diesel was handled flawlessly. The car feels brand new again.", rating: 5 },
   { name: "B. Otieno", text: "They came to my office in Westlands for a mobile scan. Saved me half a day. Highly recommend.", rating: 5 },
   { name: "S. Kimani", text: "Pre-purchase inspection saved me from buying a problematic Demio. Worth every shilling.", rating: 5 },
@@ -105,7 +111,7 @@ function Header() {
     <header className="sticky top-0 z-40 backdrop-blur-md bg-background/85 border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         <a href="#top" className="flex items-center gap-3">
-          <img src={logo} alt="Maztech logo" className="h-24 w-24 object-contain" width={96} height={96} />
+          <img src={logo} alt="Mazda Auto Center logo" className="h-24 w-24 object-contain" width={96} height={96} />
         </a>
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
           <a href="#services" className="hover:text-brand-orange transition">Services</a>
@@ -116,7 +122,7 @@ function Header() {
         </nav>
         <a href="#request">
           <Button className="bg-brand-orange text-white hover:opacity-90 rounded-full px-5">
-            Book a Scan <ArrowRight className="ml-1 h-4 w-4" />
+            Book a Service <ArrowRight className="ml-1 h-4 w-4" />
           </Button>
         </a>
       </div>
@@ -130,7 +136,7 @@ function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
         <div>
           <h1 className="mt-2 font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.05] text-foreground">
-            Precision Mazda Diagnostics done right.
+            Precision Mazda Diagnostics, Repair & Service done right.
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl">
             From check engine lights to DPF regeneration and ECU coding we restore your Mazda with dealer-level tools and honest advice.
@@ -199,7 +205,7 @@ function About() {
     <section id="about" className="py-20 lg:py-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
         <div className="relative order-2 lg:order-1">
-          <img src={aboutImg} alt="Maztech specialists working on a Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
+          <img src={aboutImg} alt="Mazda Auto Center specialists working on a Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div className="order-1 lg:order-2">
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">About Us</div>
@@ -207,7 +213,7 @@ function About() {
             Solutions you can trust.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
-            Maztech is Nairobi's dedicated Mazda diagnostics workshop. We combine genuine OE-level tooling with a deep specialist focus on SkyActiv engines, i-Stop systems, ECU coding and DPF restoration.
+            Mazda Auto Center is Nairobi's dedicated Mazda diagnostics workshop. We combine genuine OE-level tooling with a deep specialist focus on SkyActiv engines, i-Stop systems, ECU coding and DPF restoration.
           </p>
           <p className="mt-4 text-muted-foreground">
             Our mission is simple give Mazda owners in Kenya straight answers, accurate diagnoses, and lasting fixes, all backed by a workmanship guarantee.
@@ -232,8 +238,8 @@ function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Our Services"
-          title={<>Comprehensive diagnostics</>}
-          desc="Specialist services covering every electronic and mechanical system in your Mazda."
+          title={<>Diagnostics, Repair, Bodyworks & Service</>}
+          desc="Specialist care covering every electronic, mechanical and body system in your Mazda."
         />
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {services.map((s) => {
@@ -264,7 +270,7 @@ function Advantage() {
     <section className="py-20 lg:py-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
         <div className="relative order-2 lg:order-1">
-          <img src={advantageImg} alt="Maztech technician with serviced Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
+          <img src={advantageImg} alt="Mazda Auto Center technician with serviced Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div className="order-1 lg:order-2">
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Our Advantage</div>
@@ -330,7 +336,7 @@ function MobileServices() {
           </a>
         </div>
         <div className="relative">
-          <img src={mobileImg} alt="Maztech mobile diagnostic session inside customer's Mazda" loading="lazy" width={1200} height={1200} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
+          <img src={mobileImg} alt="Mazda Auto Center mobile diagnostic session inside customer's Mazda" loading="lazy" width={1200} height={1200} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
       </div>
     </section>
@@ -361,12 +367,12 @@ function Gallery() {
         <SectionHeading
           eyebrow="Our Work"
           title={<>Discover our work</>}
-          desc="A glimpse inside Maztech Mazdas serviced, diagnosed and back on the road."
+          desc="A glimpse inside Mazda Auto Center Mazdas serviced, diagnosed and back on the road."
         />
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
           {gallery.map((src, i) => (
             <div key={i} className="relative overflow-hidden rounded-2xl group aspect-[4/3]">
-              <img src={src} alt={`Maztech work sample ${i + 1}`} loading="lazy" width={800} height={600} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <img src={src} alt={`Mazda Auto Center work sample ${i + 1}`} loading="lazy" width={800} height={600} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               <div className="absolute inset-0 bg-gradient-to-t from-brand-blue-deep/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition" />
             </div>
           ))}
@@ -433,8 +439,8 @@ function RequestForm() {
             </p>
             <div className="mt-6 space-y-3 text-sm">
               <div className="flex items-center gap-3"><Phone className="h-4 w-4 text-brand-orange" /> +254 740 570 038</div>
-              <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-brand-orange" /> support@maztech.co.ke</div>
-              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-brand-orange" /> Mountain View Mall, Waiyaki Way</div>
+              <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-brand-orange" /> support@mazdaautocenter.co.ke</div>
+              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-brand-orange" /> Membley, Thika Road, Nairobi</div>
             </div>
           </div>
           <form onSubmit={onSubmit} className="space-y-4">
@@ -493,7 +499,7 @@ function Support() {
     <section className="py-20 lg:py-28 bg-secondary/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
         <div className="relative max-w-sm mx-auto lg:max-w-md">
-          <img src={supportImg} alt="Maztech support agent" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
+          <img src={supportImg} alt="Mazda Auto Center support agent" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div>
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Talk to Support</div>
@@ -509,7 +515,7 @@ function Support() {
                 <Phone className="mr-2 h-4 w-4" /> Call Support
               </Button>
             </a>
-            <a href="mailto:support@maztech.co.ke">
+            <a href="mailto:support@mazdaautocenter.co.ke">
               <Button variant="outline" className="rounded-full px-7 border-2">
                 <Mail className="mr-2 h-4 w-4" /> Email Us
               </Button>
@@ -527,8 +533,8 @@ function Contacts() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-6">
         {[
           { icon: Phone, title: "Call us", v: "+254 740 570 038", href: "tel:+254740570038" },
-          { icon: MapPin, title: "Visit us", v: "Mountain View Mall, Waiyaki Way, Nairobi", href: "https://maps.google.com/?q=Mountain+View+Mall+Waiyaki+Way+Nairobi" },
-          { icon: Mail, title: "Email us", v: "support@maztech.co.ke", href: "mailto:support@maztech.co.ke" },
+          { icon: MapPin, title: "Visit us", v: "Membley, Thika Road, Nairobi, Kenya", href: "https://maps.google.com/?q=Membley+Thika+Road+Nairobi" },
+          { icon: Mail, title: "Email us", v: "support@mazdaautocenter.co.ke", href: "mailto:support@mazdaautocenter.co.ke" },
         ].map((c) => {
           const Icon = c.icon;
           return (
@@ -552,7 +558,7 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid md:grid-cols-4 gap-10">
         <div className="md:col-span-2">
           <div className="flex items-center gap-3">
-            <img src={logo} alt="Maztech" className="h-28 w-28 object-contain" width={112} height={112} />
+            <img src={logo} alt="Mazda Auto Center" className="h-28 w-28 object-contain" width={112} height={112} />
           </div>
           <p className="mt-5 text-muted-foreground max-w-md">
             Dedicated Mazda diagnostics workshop dealer-level tools, specialist expertise and honest service.
@@ -571,13 +577,13 @@ function Footer() {
           <div className="font-semibold mb-4">Contact</div>
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li>+254 740 570 038</li>
-            <li>support@maztech.co.ke</li>
-            <li>Mountain View Mall,<br />Waiyaki Way</li>
+            <li>support@mazdaautocenter.co.ke</li>
+            <li>Membley,<br />Thika Road</li>
           </ul>
         </div>
       </div>
       <div className="border-t border-border py-5 text-center text-xs text-muted-foreground">
-        © {new Date().getFullYear()} Maztech Mazda ECU Solutions. All rights reserved.
+        © {new Date().getFullYear()} Mazda Auto Center. All rights reserved.
       </div>
     </footer>
   );
