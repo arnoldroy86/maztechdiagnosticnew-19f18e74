@@ -11,7 +11,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 import { Toaster } from "@/components/ui/sonner";
 
-import logo from "@/assets/mac-logo.png";
+import logoAsset from "@/assets/maztech-logo.png.asset.json";
 import heroImg from "@/assets/hero-diagnostics.jpg";
 import aboutImg from "@/assets/about-trust.jpg";
 import advantageImg from "@/assets/advantage-owners.jpg";
@@ -36,7 +36,19 @@ import svcRepair from "@/assets/svc-repair.jpg";
 import svcBodyworks from "@/assets/svc-bodyworks.jpg";
 import svcGeneral from "@/assets/svc-service.jpg";
 
-export const Route = createFileRoute("/")({ component: Landing });
+export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Maztech — Mazda Diagnostics, Service & Repair" },
+      { name: "description", content: "Maztech provides specialist Mazda diagnostics, servicing, repairs and mobile support in Nairobi, Kenya." },
+      { property: "og:title", content: "Maztech — Mazda Diagnostics, Service & Repair" },
+      { property: "og:description", content: "Maztech provides specialist Mazda diagnostics, servicing, repairs and mobile support in Nairobi, Kenya." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
+  component: Landing,
+});
 
 const services = [
   { icon: ScanLine, title: "Full Advanced System Scan", desc: "Complete vehicle scan across every Mazda control module.", img: svcFullscan },
@@ -66,7 +78,7 @@ const models = ["Mazda 2", "Mazda 3", "Mazda 6", "CX-3", "CX-5", "CX-9"];
 const gallery = [gal1, gal2, gal3, gal4, gal5, gal6];
 
 const testimonials = [
-  { name: "J. Mwangi", text: "Mazda Auto Center diagnosed an i-Stop issue three other garages had missed on my CX-5. Quick, professional and fair pricing.", rating: 5 },
+  { name: "J. Mwangi", text: "Maztech diagnosed an i-Stop issue three other garages had missed on my CX-5. Quick, professional and fair pricing.", rating: 5 },
   { name: "A. Wanjiku", text: "DPF regeneration on my Mazda 6 diesel was handled flawlessly. The car feels brand new again.", rating: 5 },
   { name: "B. Otieno", text: "They came to my office in Westlands for a mobile scan. Saved me half a day. Highly recommend.", rating: 5 },
   { name: "S. Kimani", text: "Pre-purchase inspection saved me from buying a problematic Demio. Worth every shilling.", rating: 5 },
@@ -111,7 +123,7 @@ function Header() {
     <header className="sticky top-0 z-40 backdrop-blur-md bg-background/85 border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         <a href="#top" className="flex items-center gap-3">
-          <img src={logo} alt="Mazda Auto Center logo" className="h-24 w-24 object-contain" width={96} height={96} />
+          <img src={logoAsset.url} alt="Maztech logo" className="h-24 w-24 object-contain" width={96} height={96} />
         </a>
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
           <a href="#services" className="hover:text-brand-orange transition">Services</a>
@@ -121,7 +133,7 @@ function Header() {
           <Link to="/contact" className="hover:text-brand-orange transition">Contact</Link>
         </nav>
         <a href="#request">
-          <Button className="bg-brand-orange text-white hover:opacity-90 rounded-full px-5">
+          <Button className="bg-foreground text-background hover:bg-foreground/85 rounded-full px-5">
             Book a Service <ArrowRight className="ml-1 h-4 w-4" />
           </Button>
         </a>
@@ -143,7 +155,7 @@ function Hero() {
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#request">
-              <Button size="lg" className="bg-brand-orange text-white rounded-full px-8 hover:opacity-90">
+              <Button size="lg" className="bg-foreground text-background rounded-full px-8 hover:bg-foreground/85">
                 Request Service <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
             </a>
@@ -193,7 +205,7 @@ function About() {
     <section id="about" className="py-20 lg:py-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
         <div className="relative order-2 lg:order-1">
-          <img src={aboutImg} alt="Mazda Auto Center specialists working on a Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
+          <img src={aboutImg} alt="Maztech specialists working on a Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div className="order-1 lg:order-2">
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">About Us</div>
@@ -201,7 +213,7 @@ function About() {
             Solutions you can trust.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
-            Mazda Auto Center is Nairobi's dedicated Mazda diagnostics workshop. We combine genuine OE-level tooling with a deep specialist focus on SkyActiv engines, i-Stop systems, ECU coding and DPF restoration.
+            Maztech is Nairobi's dedicated Mazda diagnostics workshop. We combine genuine OE-level tooling with a deep specialist focus on SkyActiv engines, i-Stop systems, ECU coding and DPF restoration.
           </p>
           <p className="mt-4 text-muted-foreground">
             Our mission is simple give Mazda owners in Kenya straight answers, accurate diagnoses, and lasting fixes, all backed by a workmanship guarantee.
@@ -258,7 +270,7 @@ function Advantage() {
     <section className="py-20 lg:py-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
         <div className="relative order-2 lg:order-1">
-          <img src={advantageImg} alt="Mazda Auto Center technician with serviced Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
+          <img src={advantageImg} alt="Maztech technician with serviced Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div className="order-1 lg:order-2">
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Our Advantage</div>
@@ -318,13 +330,13 @@ function MobileServices() {
             ))}
           </ul>
           <a href="#request" className="inline-block mt-8">
-            <Button className="bg-brand-orange text-white rounded-full px-7 hover:opacity-90">
+            <Button className="bg-foreground text-background rounded-full px-7 hover:bg-foreground/85">
               Book Mobile Visit <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
           </a>
         </div>
         <div className="relative">
-          <img src={mobileImg} alt="Mazda Auto Center mobile diagnostic session inside customer's Mazda" loading="lazy" width={1200} height={1200} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
+          <img src={mobileImg} alt="Maztech mobile diagnostic session inside customer's Mazda" loading="lazy" width={1200} height={1200} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
       </div>
     </section>
@@ -355,12 +367,12 @@ function Gallery() {
         <SectionHeading
           eyebrow="Our Work"
           title={<>Discover our work</>}
-          desc="A glimpse inside Mazda Auto Center Mazdas serviced, diagnosed and back on the road."
+          desc="A glimpse inside Maztech Mazdas serviced, diagnosed and back on the road."
         />
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
           {gallery.map((src, i) => (
             <div key={i} className="relative overflow-hidden rounded-2xl group aspect-[4/3]">
-              <img src={src} alt={`Mazda Auto Center work sample ${i + 1}`} loading="lazy" width={800} height={600} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <img src={src} alt={`Maztech work sample ${i + 1}`} loading="lazy" width={800} height={600} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               <div className="absolute inset-0 bg-gradient-to-t from-brand-blue-deep/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition" />
             </div>
           ))}
@@ -416,7 +428,7 @@ function RequestForm() {
     }, 800);
   };
   return (
-    <section id="request" className="py-20 lg:py-28 bg-brand-orange">
+    <section id="request" className="py-20 lg:py-28 bg-foreground">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-card rounded-3xl shadow-elegant p-8 sm:p-12 grid lg:grid-cols-2 gap-10">
           <div>
@@ -439,7 +451,7 @@ function RequestForm() {
             <Input required name="model" placeholder="Mazda model & year (e.g. CX-5 2017)" maxLength={80} />
             <Input name="email" type="email" placeholder="Email (optional)" maxLength={120} />
             <Textarea required name="message" placeholder="Briefly describe the issue" rows={4} maxLength={500} />
-            <Button type="submit" disabled={submitting} className="w-full bg-brand-orange text-white rounded-full h-12 hover:opacity-90">
+            <Button type="submit" disabled={submitting} className="w-full bg-foreground text-background rounded-full h-12 hover:bg-foreground/85">
               {submitting ? "Sending..." : (<>Send Request <Send className="ml-2 h-4 w-4" /></>)}
             </Button>
           </form>
@@ -487,7 +499,7 @@ function Support() {
     <section className="py-20 lg:py-28 bg-secondary/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
         <div className="relative max-w-sm mx-auto lg:max-w-md">
-          <img src={supportImg} alt="Mazda Auto Center support agent" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
+          <img src={supportImg} alt="Maztech support agent" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div>
           <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Talk to Support</div>
@@ -499,7 +511,7 @@ function Support() {
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="tel:+254740570038">
-              <Button className="bg-brand-orange text-white rounded-full px-7 hover:opacity-90">
+              <Button className="bg-foreground text-background rounded-full px-7 hover:bg-foreground/85">
                 <Phone className="mr-2 h-4 w-4" /> Call Support
               </Button>
             </a>
@@ -527,8 +539,8 @@ function Contacts() {
           const Icon = c.icon;
           return (
             <a key={c.title} href={c.href} className="group bg-card border border-border rounded-2xl p-7 hover:shadow-elegant hover:-translate-y-1 transition-all">
-              <div className="h-12 w-12 rounded-xl bg-brand-orange flex items-center justify-center mb-4 group-hover:scale-110 transition">
-                <Icon className="h-6 w-6 text-white" />
+              <div className="h-12 w-12 rounded-xl bg-foreground flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                <Icon className="h-6 w-6 text-background" />
               </div>
               <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">{c.title}</div>
               <div className="mt-2 font-display font-semibold text-lg">{c.v}</div>
@@ -546,7 +558,7 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid md:grid-cols-4 gap-10">
         <div className="md:col-span-2">
           <div className="flex items-center gap-3">
-            <img src={logo} alt="Mazda Auto Center" className="h-28 w-28 object-contain" width={112} height={112} />
+            <img src={logoAsset.url} alt="Maztech" className="h-28 w-28 object-contain" width={112} height={112} />
           </div>
           <p className="mt-5 text-muted-foreground max-w-md">
             Dedicated Mazda diagnostics workshop dealer-level tools, specialist expertise and honest service.
@@ -571,7 +583,7 @@ function Footer() {
         </div>
       </div>
       <div className="border-t border-border py-5 text-center text-xs text-muted-foreground">
-        © {new Date().getFullYear()} Mazda Auto Center. All rights reserved.
+        © {new Date().getFullYear()} Maztech. All rights reserved.
       </div>
     </footer>
   );
@@ -583,7 +595,7 @@ function WhatsAppWidget() {
       href="https://wa.me/+254740570038"
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 bg-brand-orange text-white rounded-full p-4 shadow-lg hover:opacity-90 transition"
+      className="fixed bottom-6 right-6 z-50 bg-foreground text-background rounded-full p-4 shadow-lg hover:bg-foreground/85 transition"
       aria-label="Chat on WhatsApp"
     >
       <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
