@@ -66,7 +66,7 @@ const services = [
 
 const advantages = [
   { icon: Car, title: "Mazda Specialists", desc: "100% focused on Mazda every model, every system." },
-  { icon: Cpu, title: "Dealer-Level Tools", desc: "Genuine OE software and protocols, not generic scanners." },
+  { icon: Cpu, title: "Advanced Diagnostic Tools", desc: "Specialist software and protocols, not generic scanners." },
   { icon: Clock, title: "Fast Turnaround", desc: "Most diagnoses completed within the same visit." },
   { icon: Award, title: "Transparent Pricing", desc: "Clear quotes upfront no surprises after the work." },
   { icon: HeartHandshake, title: "Honest Advice", desc: "We tell you what's truly needed, nothing more." },
@@ -121,9 +121,9 @@ function Landing() {
 function Header() {
   return (
     <header className="sticky top-0 z-40 backdrop-blur-md bg-background/85 border-b border-border">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-32 flex items-center justify-between">
         <a href="#top" className="flex items-center gap-3">
-          <img src={logoAsset.url} alt="Maztech logo" className="h-24 w-24 object-contain" width={96} height={96} />
+          <img src={logoAsset.url} alt="Maztech logo" className="h-48 w-48 object-contain" width={192} height={192} />
         </a>
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
           <a href="#services" className="hover:text-brand-orange transition">Services</a>
@@ -151,7 +151,7 @@ function Hero() {
             Precision Mazda Diagnostics, Service & Repair.
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl">
-            From check engine lights to DPF regeneration, we restore your Mazda with dealer-level tools and honest advice.
+            From check engine lights to DPF regeneration, we restore your Mazda with advanced diagnostic tools and honest advice.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#request">
@@ -181,7 +181,7 @@ function Hero() {
             </div>
             <div>
               <div className="text-sm font-semibold">Genuine Mazda IDS</div>
-              <div className="text-xs text-muted-foreground">Dealer-level tooling</div>
+              <div className="text-xs text-muted-foreground">Specialist diagnostic tooling</div>
             </div>
           </div>
         </div>
@@ -213,13 +213,13 @@ function About() {
             Solutions you can trust.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
-            Maztech is Nairobi's dedicated Mazda diagnostics workshop. We combine genuine OE-level tooling with a deep specialist focus on SkyActiv engines, i-Stop systems, ECU coding and DPF restoration.
+            Maztech is Nairobi's dedicated Mazda diagnostics workshop. We combine advanced diagnostic tooling with a deep specialist focus on SkyActiv engines, i-Stop systems, ECU coding and DPF restoration.
           </p>
           <p className="mt-4 text-muted-foreground">
             Our mission is simple give Mazda owners in Kenya straight answers, accurate diagnoses, and lasting fixes, all backed by a workmanship guarantee.
           </p>
           <ul className="mt-8 space-y-3">
-            {["Dealer-level diagnostic equipment", "Mazda-trained specialists", "Workshop & mobile coverage in Nairobi", "Transparent pricing on every job"].map((b) => (
+            {["Advanced diagnostic equipment", "Mazda-trained specialists", "Workshop & mobile coverage in Nairobi", "Transparent pricing on every job"].map((b) => (
               <li key={b} className="flex items-start gap-3">
                 <CheckCircle2 className="h-5 w-5 text-brand-orange mt-0.5 shrink-0" />
                 <span className="text-foreground">{b}</span>
@@ -439,8 +439,8 @@ function RequestForm() {
             </p>
             <div className="mt-6 space-y-3 text-sm">
               <div className="flex items-center gap-3"><Phone className="h-4 w-4 text-brand-orange" /> +254 740 570 038</div>
-              <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-brand-orange" /> support@mazdaautocenter.co.ke</div>
-              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-brand-orange" /> Membley, Thika Road, Nairobi</div>
+              <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-brand-orange" /> info@maztech.co.ke</div>
+              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-brand-orange" /> Loresho, Waiyaki Way, Nairobi</div>
             </div>
           </div>
           <form onSubmit={onSubmit} className="space-y-4">
@@ -515,7 +515,7 @@ function Support() {
                 <Phone className="mr-2 h-4 w-4" /> Call Support
               </Button>
             </a>
-            <a href="mailto:support@mazdaautocenter.co.ke">
+            <a href="mailto:info@maztech.co.ke">
               <Button variant="outline" className="rounded-full px-7 border-2">
                 <Mail className="mr-2 h-4 w-4" /> Email Us
               </Button>
@@ -533,8 +533,8 @@ function Contacts() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-6">
         {[
           { icon: Phone, title: "Call us", v: "+254 740 570 038", href: "tel:+254740570038" },
-          { icon: MapPin, title: "Visit us", v: "Membley, Thika Road, Nairobi, Kenya", href: "https://maps.google.com/?q=Membley+Thika+Road+Nairobi" },
-          { icon: Mail, title: "Email us", v: "support@mazdaautocenter.co.ke", href: "mailto:support@mazdaautocenter.co.ke" },
+          { icon: MapPin, title: "Visit us", v: "Loresho, Waiyaki Way, Nairobi", href: "https://maps.google.com/?q=Loresho+Waiyaki+Way+Nairobi" },
+          { icon: Mail, title: "Email us", v: "info@maztech.co.ke", href: "mailto:info@maztech.co.ke" },
         ].map((c) => {
           const Icon = c.icon;
           return (
@@ -558,10 +558,10 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid md:grid-cols-4 gap-10">
         <div className="md:col-span-2">
           <div className="flex items-center gap-3">
-            <img src={logoAsset.url} alt="Maztech" className="h-28 w-28 object-contain" width={112} height={112} />
+            <img src={logoAsset.url} alt="Maztech" className="h-56 w-56 object-contain" width={224} height={224} />
           </div>
           <p className="mt-5 text-muted-foreground max-w-md">
-            Dedicated Mazda diagnostics workshop dealer-level tools, specialist expertise and honest service.
+            Dedicated Mazda diagnostics workshop with advanced tools, specialist expertise and honest service.
           </p>
         </div>
         <div>
@@ -577,8 +577,8 @@ function Footer() {
           <div className="font-semibold mb-4">Contact</div>
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li>+254 740 570 038</li>
-            <li>support@mazdaautocenter.co.ke</li>
-            <li>Membley,<br />Thika Road</li>
+            <li>info@maztech.co.ke</li>
+            <li>Loresho,<br />Waiyaki Way, Nairobi</li>
           </ul>
         </div>
       </div>

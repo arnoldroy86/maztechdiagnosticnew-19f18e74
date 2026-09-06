@@ -14,7 +14,7 @@ export const Route = createFileRoute("/contact")({
       { title: "Contact Maztech — Mazda Diagnostics Nairobi" },
       { name: "description", content: "Get in touch with Maztech. Call, email or visit our Nairobi workshop for expert Mazda diagnostics and repairs." },
       { property: "og:title", content: "Contact Maztech — Mazda Diagnostics Nairobi" },
-      { property: "og:description", content: "Reach Maztech by phone, WhatsApp, email or visit our Membley workshop on Thika Road, Nairobi, Kenya." },
+      { property: "og:description", content: "Reach Maztech by phone, WhatsApp, email or visit our Loresho workshop on Waiyaki Way, Nairobi." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -38,9 +38,9 @@ function ContactPage() {
 function Header() {
   return (
     <header className="sticky top-0 z-40 backdrop-blur-md bg-background/85 border-b border-border">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-32 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3">
-          <img src={logoAsset.url} alt="Maztech logo" className="h-24 w-24 object-contain" width={96} height={96} />
+          <img src={logoAsset.url} alt="Maztech logo" className="h-48 w-48 object-contain" width={192} height={192} />
         </Link>
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
           <Link to="/" className="hover:text-brand-orange transition">Home</Link>
@@ -79,8 +79,8 @@ function ContactCards() {
   const items = [
     { icon: Phone, title: "Call us", value: "+254 740 570 038", sub: "Mon – Sat, 8am – 6pm", href: "tel:+254740570038" },
     { icon: MessageCircle, title: "WhatsApp", value: "+254 740 570 038", sub: "Fastest response", href: "https://wa.me/254740570038" },
-    { icon: Mail, title: "Email us", value: "support@mazdaautocenter.co.ke", sub: "Reply within 24 hours", href: "mailto:support@mazdaautocenter.co.ke" },
-    { icon: MapPin, title: "Visit us", value: "Membley", sub: "Thika Road, Nairobi, Kenya", href: "https://maps.google.com/?q=Membley+Thika+Road+Nairobi" },
+    { icon: Mail, title: "Email us", value: "info@maztech.co.ke", sub: "Reply within 24 hours", href: "mailto:info@maztech.co.ke" },
+    { icon: MapPin, title: "Visit us", value: "Loresho", sub: "Waiyaki Way, Nairobi", href: "https://maps.google.com/?q=Loresho+Waiyaki+Way+Nairobi" },
   ];
   return (
     <section className="py-16 lg:py-20">
@@ -157,7 +157,7 @@ function FormAndMap() {
           <div className="rounded-3xl overflow-hidden shadow-elegant border border-border bg-card">
             <iframe
               title="Maztech location"
-              src="https://www.google.com/maps?q=Membley+Thika+Road+Nairobi&output=embed"
+              src="https://www.google.com/maps?q=Loresho+Waiyaki+Way+Nairobi&output=embed"
               width="100%"
               height="320"
               loading="lazy"
@@ -182,7 +182,7 @@ function Footer() {
     <footer className="border-t border-border bg-secondary/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-3">
-          <img src={logoAsset.url} alt="Maztech" className="h-16 w-16 object-contain" width={64} height={64} />
+          <img src={logoAsset.url} alt="Maztech" className="h-32 w-32 object-contain" width={128} height={128} />
           <span className="text-sm text-muted-foreground">© {new Date().getFullYear()} Maztech. All rights reserved.</span>
         </div>
         <Link to="/" className="text-sm font-medium hover:text-brand-orange">← Back to home</Link>
