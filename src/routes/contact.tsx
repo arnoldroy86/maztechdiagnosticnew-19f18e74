@@ -116,8 +116,7 @@ function FormAndMap() {
     <section className="py-16 lg:py-20 bg-secondary/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10">
         <div className="bg-card rounded-3xl shadow-elegant p-8 sm:p-10 border border-border">
-          <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Send a Message</div>
-          <h2 className="mt-3 font-display font-bold text-3xl">We'd love to hear from you</h2>
+          <h2 className="font-display font-bold text-3xl">We'd love to hear from you</h2>
           <p className="mt-3 text-muted-foreground">
             Fill in the form and our team will respond within working hours.
           </p>
