@@ -472,8 +472,7 @@ function Support() {
           <img src={supportImg} alt="Maztech support agent" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div>
-          <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Talk to Support</div>
-          <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
             Let us help you.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
