@@ -248,8 +248,7 @@ function Advantage() {
           <img src={advantageImg} alt="Maztech technician with serviced Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div className="order-1 lg:order-2">
-          <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Our Advantage</div>
-          <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
             Why Mazda owners choose us
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
