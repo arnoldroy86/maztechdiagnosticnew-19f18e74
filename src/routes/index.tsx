@@ -161,15 +161,6 @@ function Hero() {
             height={1200}
             className="relative rounded-3xl shadow-elegant w-full h-auto object-cover"
           />
-          <div className="absolute -bottom-6 -left-6 bg-card rounded-2xl shadow-elegant p-4 border border-border hidden sm:flex items-center gap-3">
-            <div className="h-10 w-10 rounded-full bg-brand-orange/15 flex items-center justify-center">
-              <CheckCircle2 className="h-5 w-5 text-brand-orange" />
-            </div>
-            <div>
-              <div className="text-sm font-semibold">Genuine Mazda IDS</div>
-              <div className="text-xs text-muted-foreground">Specialist diagnostic tooling</div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
