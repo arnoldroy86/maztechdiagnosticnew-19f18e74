@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import {
   Phone, MapPin, Mail, ArrowRight, CheckCircle2, ShieldCheck, Wrench,
-  Gauge, Cpu, BatteryCharging, Activity, AlertTriangle, ScanLine, Car,
+  Cpu, AlertTriangle, ScanLine, Car,
   Truck, Clock, Award, HeartHandshake, Plus, Minus, Star, Send,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -11,7 +11,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 import { Toaster } from "@/components/ui/sonner";
 
-import logoAsset from "@/assets/maztech-logo.png.asset.json";
+
 import heroImg from "@/assets/hero-diagnostics.jpg";
 import aboutImg from "@/assets/about-trust.jpg";
 import advantageImg from "@/assets/advantage-owners.jpg";
@@ -21,10 +21,6 @@ import svcFullscan from "@/assets/svc-fullscan.jpg";
 import svcCheckEngine from "@/assets/svc-checkengine.jpg";
 import svcDpf from "@/assets/svc-dpf.jpg";
 import svcPrepurchase from "@/assets/svc-prepurchase.jpg";
-import svcCoding from "@/assets/svc-coding.jpg";
-import svcBattery from "@/assets/svc-battery.jpg";
-import svcLivedata from "@/assets/svc-livedata.jpg";
-import svcFault from "@/assets/svc-faultcodes.jpg";
 import gal1 from "@/assets/gal1.jpg";
 import gal2 from "@/assets/gal2.jpg";
 import gal3 from "@/assets/gal3.jpg";
@@ -32,9 +28,6 @@ import gal4 from "@/assets/gal4.jpg";
 import gal5 from "@/assets/gal5.jpg";
 import gal6 from "@/assets/gal6.jpg";
 import mazdaModels from "@/assets/mazda-models.png";
-import svcRepair from "@/assets/svc-repair.jpg";
-import svcBodyworks from "@/assets/svc-bodyworks.jpg";
-import svcGeneral from "@/assets/svc-service.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -55,13 +48,6 @@ const services = [
   { icon: AlertTriangle, title: "Check Engine Diagnosis", desc: "Pinpoint the root cause of every dashboard warning.", img: svcCheckEngine },
   { icon: Wrench, title: "DPF Diagnostics & Regeneration", desc: "Forced regen and DPF health restoration for SkyActiv-D.", img: svcDpf },
   { icon: ShieldCheck, title: "Pre-Purchase Inspection", desc: "Buy with confidence full electronic & mechanical report.", img: svcPrepurchase },
-  { icon: Cpu, title: "Basic Coding & Configuration", desc: "Module coding, key programming and feature activation.", img: svcCoding },
-  { icon: BatteryCharging, title: "Battery & i-Stop Analysis", desc: "Deep battery testing and i-Stop system reset & registration.", img: svcBattery },
-  { icon: Activity, title: "Live Data Diagnostics", desc: "Real-time sensor monitoring to catch intermittent faults.", img: svcLivedata },
-  { icon: Gauge, title: "Fault Interpretation & Clearing", desc: "Accurate DTC reading, interpretation and safe clearing.", img: svcFault },
-  { icon: Wrench, title: "Mechanical Repair", desc: "Engine, suspension, brakes and transmission repairs done right.", img: svcRepair },
-  { icon: Car, title: "Bodyworks", desc: "Panel beating, dent removal and professional spray painting.", img: svcBodyworks },
-  { icon: Clock, title: "Routine Service", desc: "Oil, filters and full scheduled servicing with genuine parts.", img: svcGeneral },
 ];
 
 const advantages = [
@@ -123,7 +109,7 @@ function Header() {
     <header className="sticky top-0 z-40 backdrop-blur-md bg-background/85 border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-32 flex items-center justify-between">
         <a href="#top" className="flex items-center gap-3">
-          <img src={logoAsset.url} alt="Maztech logo" className="h-48 w-48 object-contain" width={192} height={192} />
+          <img src={"/maztech-logo.png"} alt="Maztech logo" className="h-48 w-48 object-contain" width={192} height={192} />
         </a>
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
           <a href="#services" className="hover:text-brand-orange transition">Services</a>
@@ -440,7 +426,7 @@ function RequestForm() {
             <div className="mt-6 space-y-3 text-sm">
               <div className="flex items-center gap-3"><Phone className="h-4 w-4 text-brand-orange" /> +254 740 570 038</div>
               <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-brand-orange" /> info@maztech.co.ke</div>
-              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-brand-orange" /> Loresho, Waiyaki Way, Nairobi</div>
+              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-brand-orange" /> Dakar Road, Industrial Area, Nairobi</div>
             </div>
           </div>
           <form onSubmit={onSubmit} className="space-y-4">
@@ -533,7 +519,7 @@ function Contacts() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-6">
         {[
           { icon: Phone, title: "Call us", v: "+254 740 570 038", href: "tel:+254740570038" },
-          { icon: MapPin, title: "Visit us", v: "Loresho, Waiyaki Way, Nairobi", href: "https://maps.google.com/?q=Loresho+Waiyaki+Way+Nairobi" },
+          { icon: MapPin, title: "Visit us", v: "Dakar Road, Industrial Area, Nairobi", href: "https://maps.google.com/?q=Dakar+Road+Industrial+Area+Nairobi" },
           { icon: Mail, title: "Email us", v: "info@maztech.co.ke", href: "mailto:info@maztech.co.ke" },
         ].map((c) => {
           const Icon = c.icon;
@@ -558,7 +544,7 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid md:grid-cols-4 gap-10">
         <div className="md:col-span-2">
           <div className="flex items-center gap-3">
-            <img src={logoAsset.url} alt="Maztech" className="h-56 w-56 object-contain" width={224} height={224} />
+            <img src={"/maztech-logo.png"} alt="Maztech" className="h-56 w-56 object-contain" width={224} height={224} />
           </div>
           <p className="mt-5 text-muted-foreground max-w-md">
             Dedicated Mazda diagnostics workshop with advanced tools, specialist expertise and honest service.
@@ -578,7 +564,7 @@ function Footer() {
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li>+254 740 570 038</li>
             <li>info@maztech.co.ke</li>
-            <li>Loresho,<br />Waiyaki Way, Nairobi</li>
+            <li>Dakar Road,<br />Industrial Area, Nairobi</li>
           </ul>
         </div>
       </div>
