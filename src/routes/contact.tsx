@@ -88,7 +88,7 @@ function ContactCards() {
           const Icon = c.icon;
           return (
             <a key={c.title} href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" className="group bg-card border border-border rounded-2xl p-7 hover:shadow-elegant hover:-translate-y-1 transition-all">
-              <div className="h-12 w-12 rounded-xl bg-brand-orange flex items-center justify-center mb-4 group-hover:scale-110 transition">
+              <div className="h-12 w-12 rounded-xl bg-foreground flex items-center justify-center mb-4 group-hover:scale-110 transition">
                 <Icon className="h-6 w-6 text-white" />
               </div>
               <div className="text-xs font-semibold tracking-widest uppercase text-brand-orange">{c.title}</div>
@@ -139,8 +139,8 @@ function FormAndMap() {
         <div className="space-y-6">
           <div className="bg-card rounded-3xl shadow-elegant p-8 border border-border">
             <div className="flex items-start gap-4">
-              <div className="h-12 w-12 rounded-xl bg-brand-orange/10 flex items-center justify-center shrink-0">
-                <Clock className="h-6 w-6 text-brand-orange" />
+              <div className="h-12 w-12 rounded-xl bg-foreground/10 flex items-center justify-center shrink-0">
+                <Clock className="h-6 w-6 text-foreground" />
               </div>
               <div>
                 <h3 className="font-display font-semibold text-xl">Working Hours</h3>
