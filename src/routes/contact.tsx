@@ -6,7 +6,6 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 import { Toaster } from "@/components/ui/sonner";
-import logoAsset from "@/assets/maztech-logo.png.asset.json";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -40,7 +39,7 @@ function Header() {
     <header className="sticky top-0 z-40 backdrop-blur-md bg-background/85 border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-32 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3">
-          <img src={logoAsset.url} alt="Maztech logo" className="h-48 w-48 object-contain" width={192} height={192} />
+          <img src={"/maztech-logo.png"} alt="Maztech logo" className="h-48 w-48 object-contain" width={192} height={192} />
         </Link>
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
           <Link to="/" className="hover:text-brand-orange transition">Home</Link>
@@ -182,7 +181,7 @@ function Footer() {
     <footer className="border-t border-border bg-secondary/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-3">
-          <img src={logoAsset.url} alt="Maztech" className="h-32 w-32 object-contain" width={128} height={128} />
+          <img src={"/maztech-logo.png"} alt="Maztech" className="h-32 w-32 object-contain" width={128} height={128} />
           <span className="text-sm text-muted-foreground">© {new Date().getFullYear()} Maztech. All rights reserved.</span>
         </div>
         <Link to="/" className="text-sm font-medium hover:text-brand-orange">← Back to home</Link>

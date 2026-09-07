@@ -21,10 +21,6 @@ import svcFullscan from "@/assets/svc-fullscan.jpg";
 import svcCheckEngine from "@/assets/svc-checkengine.jpg";
 import svcDpf from "@/assets/svc-dpf.jpg";
 import svcPrepurchase from "@/assets/svc-prepurchase.jpg";
-import svcCoding from "@/assets/svc-coding.jpg";
-import svcBattery from "@/assets/svc-battery.jpg";
-import svcLivedata from "@/assets/svc-livedata.jpg";
-import svcFault from "@/assets/svc-faultcodes.jpg";
 import gal1 from "@/assets/gal1.jpg";
 import gal2 from "@/assets/gal2.jpg";
 import gal3 from "@/assets/gal3.jpg";
@@ -32,9 +28,6 @@ import gal4 from "@/assets/gal4.jpg";
 import gal5 from "@/assets/gal5.jpg";
 import gal6 from "@/assets/gal6.jpg";
 import mazdaModels from "@/assets/mazda-models.png";
-import svcRepair from "@/assets/svc-repair.jpg";
-import svcBodyworks from "@/assets/svc-bodyworks.jpg";
-import svcGeneral from "@/assets/svc-service.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -123,7 +116,7 @@ function Header() {
     <header className="sticky top-0 z-40 backdrop-blur-md bg-background/85 border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-32 flex items-center justify-between">
         <a href="#top" className="flex items-center gap-3">
-          <img src={logoAsset.url} alt="Maztech logo" className="h-48 w-48 object-contain" width={192} height={192} />
+          <img src={"/maztech-logo.png"} alt="Maztech logo" className="h-48 w-48 object-contain" width={192} height={192} />
         </a>
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
           <a href="#services" className="hover:text-brand-orange transition">Services</a>
@@ -558,7 +551,7 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid md:grid-cols-4 gap-10">
         <div className="md:col-span-2">
           <div className="flex items-center gap-3">
-            <img src={logoAsset.url} alt="Maztech" className="h-56 w-56 object-contain" width={224} height={224} />
+            <img src={"/maztech-logo.png"} alt="Maztech" className="h-56 w-56 object-contain" width={224} height={224} />
           </div>
           <p className="mt-5 text-muted-foreground max-w-md">
             Dedicated Mazda diagnostics workshop with advanced tools, specialist expertise and honest service.
