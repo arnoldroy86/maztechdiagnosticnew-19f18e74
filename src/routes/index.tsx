@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import {
   Phone, MapPin, Mail, ArrowRight, CheckCircle2, ShieldCheck, Wrench,
-  Gauge, Cpu, BatteryCharging, Activity, AlertTriangle, ScanLine, Car,
+  Cpu, AlertTriangle, ScanLine, Car,
   Truck, Clock, Award, HeartHandshake, Plus, Minus, Star, Send,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
