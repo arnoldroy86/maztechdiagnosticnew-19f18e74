@@ -167,11 +167,10 @@ function Hero() {
   );
 }
 
-function SectionHeading({ eyebrow, title, desc }: { eyebrow: string; title: React.ReactNode; desc?: string }) {
+function SectionHeading({ title, desc }: { eyebrow?: string; title: React.ReactNode; desc?: string }) {
   return (
     <div className="max-w-2xl mx-auto text-center mb-14">
-      <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">{eyebrow}</div>
-      <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">{title}</h2>
+      <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl">{title}</h2>
       {desc && <p className="mt-4 text-muted-foreground text-lg">{desc}</p>}
     </div>
   );
