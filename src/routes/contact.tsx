@@ -62,8 +62,7 @@ function Hero() {
   return (
     <section className="bg-hero-glow py-16 lg:py-20 border-b border-border">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Get In Touch</div>
-        <h1 className="mt-3 font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl">
+        <h1 className="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl">
           Contact <span className="text-foreground">Maztech</span>
         </h1>
         <p className="mt-5 text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -117,8 +116,7 @@ function FormAndMap() {
     <section className="py-16 lg:py-20 bg-secondary/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10">
         <div className="bg-card rounded-3xl shadow-elegant p-8 sm:p-10 border border-border">
-          <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Send a Message</div>
-          <h2 className="mt-3 font-display font-bold text-3xl">We'd love to hear from you</h2>
+          <h2 className="font-display font-bold text-3xl">We'd love to hear from you</h2>
           <p className="mt-3 text-muted-foreground">
             Fill in the form and our team will respond within working hours.
           </p>

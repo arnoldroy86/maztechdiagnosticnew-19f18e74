@@ -167,11 +167,10 @@ function Hero() {
   );
 }
 
-function SectionHeading({ eyebrow, title, desc }: { eyebrow: string; title: React.ReactNode; desc?: string }) {
+function SectionHeading({ title, desc }: { eyebrow?: string; title: React.ReactNode; desc?: string }) {
   return (
     <div className="max-w-2xl mx-auto text-center mb-14">
-      <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">{eyebrow}</div>
-      <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">{title}</h2>
+      <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl">{title}</h2>
       {desc && <p className="mt-4 text-muted-foreground text-lg">{desc}</p>}
     </div>
   );
@@ -185,8 +184,7 @@ function About() {
           <img src={aboutImg} alt="Maztech specialists working on a Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div className="order-1 lg:order-2">
-          <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">About Us</div>
-          <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
             Solutions you can trust.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
@@ -250,8 +248,7 @@ function Advantage() {
           <img src={advantageImg} alt="Maztech technician with serviced Mazda" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div className="order-1 lg:order-2">
-          <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Our Advantage</div>
-          <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
             Why Mazda owners choose us
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
@@ -284,10 +281,7 @@ function MobileServices() {
     <section className="py-20 lg:py-28 bg-secondary/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
         <div>
-          <div className="inline-flex items-center gap-2 rounded-full bg-brand-blue/10 text-brand-blue-deep px-3 py-1 text-xs font-semibold uppercase tracking-wide">
-            <Truck className="h-4 w-4" /> On-site service
-          </div>
-          <h2 className="mt-4 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
             Mobile diagnostics.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
@@ -409,8 +403,7 @@ function RequestForm() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-card rounded-3xl shadow-elegant p-8 sm:p-12 grid lg:grid-cols-2 gap-10">
           <div>
-            <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Request Service</div>
-            <h2 className="mt-3 font-display font-bold text-3xl lg:text-4xl">Tell us what your Mazda needs.</h2>
+            <h2 className="font-display font-bold text-3xl lg:text-4xl">Tell us what your Mazda needs.</h2>
             <p className="mt-4 text-muted-foreground">
               Fill in the form and our team will call you back within working hours to confirm an appointment or mobile visit.
             </p>
@@ -479,8 +472,7 @@ function Support() {
           <img src={supportImg} alt="Maztech support agent" loading="lazy" width={1024} height={1024} className="rounded-3xl shadow-elegant w-full h-auto object-cover" />
         </div>
         <div>
-          <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Talk to Support</div>
-          <h2 className="mt-3 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
             Let us help you.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
