@@ -48,13 +48,6 @@ const services = [
   { icon: AlertTriangle, title: "Check Engine Diagnosis", desc: "Pinpoint the root cause of every dashboard warning.", img: svcCheckEngine },
   { icon: Wrench, title: "DPF Diagnostics & Regeneration", desc: "Forced regen and DPF health restoration for SkyActiv-D.", img: svcDpf },
   { icon: ShieldCheck, title: "Pre-Purchase Inspection", desc: "Buy with confidence full electronic & mechanical report.", img: svcPrepurchase },
-  { icon: Cpu, title: "Basic Coding & Configuration", desc: "Module coding, key programming and feature activation.", img: svcCoding },
-  { icon: BatteryCharging, title: "Battery & i-Stop Analysis", desc: "Deep battery testing and i-Stop system reset & registration.", img: svcBattery },
-  { icon: Activity, title: "Live Data Diagnostics", desc: "Real-time sensor monitoring to catch intermittent faults.", img: svcLivedata },
-  { icon: Gauge, title: "Fault Interpretation & Clearing", desc: "Accurate DTC reading, interpretation and safe clearing.", img: svcFault },
-  { icon: Wrench, title: "Mechanical Repair", desc: "Engine, suspension, brakes and transmission repairs done right.", img: svcRepair },
-  { icon: Car, title: "Bodyworks", desc: "Panel beating, dent removal and professional spray painting.", img: svcBodyworks },
-  { icon: Clock, title: "Routine Service", desc: "Oil, filters and full scheduled servicing with genuine parts.", img: svcGeneral },
 ];
 
 const advantages = [
@@ -433,7 +426,7 @@ function RequestForm() {
             <div className="mt-6 space-y-3 text-sm">
               <div className="flex items-center gap-3"><Phone className="h-4 w-4 text-brand-orange" /> +254 740 570 038</div>
               <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-brand-orange" /> info@maztech.co.ke</div>
-              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-brand-orange" /> Loresho, Waiyaki Way, Nairobi</div>
+              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-brand-orange" /> Dakar Road, Industrial Area, Nairobi</div>
             </div>
           </div>
           <form onSubmit={onSubmit} className="space-y-4">
@@ -526,7 +519,7 @@ function Contacts() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-6">
         {[
           { icon: Phone, title: "Call us", v: "+254 740 570 038", href: "tel:+254740570038" },
-          { icon: MapPin, title: "Visit us", v: "Loresho, Waiyaki Way, Nairobi", href: "https://maps.google.com/?q=Loresho+Waiyaki+Way+Nairobi" },
+          { icon: MapPin, title: "Visit us", v: "Dakar Road, Industrial Area, Nairobi", href: "https://maps.google.com/?q=Dakar+Road+Industrial+Area+Nairobi" },
           { icon: Mail, title: "Email us", v: "info@maztech.co.ke", href: "mailto:info@maztech.co.ke" },
         ].map((c) => {
           const Icon = c.icon;
@@ -571,7 +564,7 @@ function Footer() {
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li>+254 740 570 038</li>
             <li>info@maztech.co.ke</li>
-            <li>Loresho,<br />Waiyaki Way, Nairobi</li>
+            <li>Dakar Road,<br />Industrial Area, Nairobi</li>
           </ul>
         </div>
       </div>
