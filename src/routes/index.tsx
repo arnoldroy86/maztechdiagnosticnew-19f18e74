@@ -403,8 +403,7 @@ function RequestForm() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-card rounded-3xl shadow-elegant p-8 sm:p-12 grid lg:grid-cols-2 gap-10">
           <div>
-            <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Request Service</div>
-            <h2 className="mt-3 font-display font-bold text-3xl lg:text-4xl">Tell us what your Mazda needs.</h2>
+            <h2 className="font-display font-bold text-3xl lg:text-4xl">Tell us what your Mazda needs.</h2>
             <p className="mt-4 text-muted-foreground">
               Fill in the form and our team will call you back within working hours to confirm an appointment or mobile visit.
             </p>
