@@ -281,10 +281,7 @@ function MobileServices() {
     <section className="py-20 lg:py-28 bg-secondary/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
         <div>
-          <div className="inline-flex items-center gap-2 rounded-full bg-brand-blue/10 text-brand-blue-deep px-3 py-1 text-xs font-semibold uppercase tracking-wide">
-            <Truck className="h-4 w-4" /> On-site service
-          </div>
-          <h2 className="mt-4 font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl">
             Mobile diagnostics.
           </h2>
           <p className="mt-5 text-muted-foreground text-lg">
