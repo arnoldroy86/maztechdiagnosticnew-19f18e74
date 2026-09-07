@@ -62,8 +62,7 @@ function Hero() {
   return (
     <section className="bg-hero-glow py-16 lg:py-20 border-b border-border">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div className="text-sm font-semibold tracking-widest uppercase text-brand-orange">Get In Touch</div>
-        <h1 className="mt-3 font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl">
+        <h1 className="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl">
           Contact <span className="text-foreground">Maztech</span>
         </h1>
         <p className="mt-5 text-lg text-muted-foreground max-w-2xl mx-auto">
