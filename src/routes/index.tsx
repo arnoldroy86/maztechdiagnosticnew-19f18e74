@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import {
   Phone, MapPin, Mail, ArrowRight, CheckCircle2, ShieldCheck, Wrench,
-  Cpu, AlertTriangle, ScanLine, Car,
+  Cpu, Car, Gauge, KeyRound, SprayCan,
   Truck, Clock, Award, HeartHandshake, Plus, Minus, Star, Send,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -18,10 +18,10 @@ import advantageImg from "@/assets/advantage-owners.jpg";
 import mobileImg from "@/assets/mobile.jpg";
 import supportAsset from "@/assets/support.png.asset.json";
 const supportImg = supportAsset.url;
-import svcFullscan from "@/assets/svc-fullscan.jpg";
-import svcCheckEngine from "@/assets/svc-checkengine.jpg";
-import svcDpf from "@/assets/svc-dpf.jpg";
-import svcPrepurchase from "@/assets/svc-prepurchase.jpg";
+import svcService from "@/assets/svc-service.jpg";
+import svcTuning from "@/assets/svc-tuning.jpg";
+import svcKeys from "@/assets/svc-keys.jpg";
+import svcBodyworks from "@/assets/svc-bodyworks.jpg";
 import gal1 from "@/assets/gal1.jpg";
 import gal2 from "@/assets/gal2.jpg";
 import gal3 from "@/assets/gal3.jpg";
@@ -45,10 +45,10 @@ export const Route = createFileRoute("/")({
 });
 
 const services = [
-  { icon: ScanLine, title: "Full Advanced System Scan", desc: "Complete vehicle scan across every Mazda control module.", img: svcFullscan },
-  { icon: AlertTriangle, title: "Check Engine Diagnosis", desc: "Pinpoint the root cause of every dashboard warning.", img: svcCheckEngine },
-  { icon: Wrench, title: "DPF Diagnostics & Regeneration", desc: "Forced regen and DPF health restoration for SkyActiv-D.", img: svcDpf },
-  { icon: ShieldCheck, title: "Pre-Purchase Inspection", desc: "Buy with confidence full electronic & mechanical report.", img: svcPrepurchase },
+  { icon: Wrench, title: "Service & Maintenance", desc: "Scheduled servicing, oil changes and general maintenance to keep your Mazda running at its best.", img: svcService },
+  { icon: Gauge, title: "Performance Tuning", desc: "Unlock more power and efficiency with professional dyno-based tuning for your Mazda.", img: svcTuning },
+  { icon: KeyRound, title: "Key Programming", desc: "Spare and replacement Mazda keys cut and programmed to your vehicle on the spot.", img: svcKeys },
+  { icon: SprayCan, title: "Body Repair & Respray", desc: "Expert dent repair, panel beating and factory-quality resprays for a flawless finish.", img: svcBodyworks },
 ];
 
 const advantages = [
