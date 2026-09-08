@@ -119,7 +119,7 @@ function Header() {
           <a href="#faq" className="hover:text-brand-orange transition">FAQ</a>
           <Link to="/contact" className="hover:text-brand-orange transition">Contact</Link>
         </nav>
-        <a href="#request">
+        <a href="https://wa.me/254740570038" target="_blank" rel="noopener noreferrer">
           <Button className="bg-foreground text-background hover:bg-foreground/85 rounded-full px-5">
             Book a Service <ArrowRight className="ml-1 h-4 w-4" />
           </Button>
@@ -141,7 +141,7 @@ function Hero() {
             From check engine lights to DPF regeneration, we restore your Mazda with advanced diagnostic tools and honest advice.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <a href="#request">
+            <a href="https://wa.me/254740570038" target="_blank" rel="noopener noreferrer">
               <Button size="lg" className="bg-foreground text-background rounded-full px-8 hover:bg-foreground/85">
                 Request Service <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
