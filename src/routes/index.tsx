@@ -16,7 +16,7 @@ import heroImg from "@/assets/hero-diagnostics.jpg";
 import aboutImg from "@/assets/about-trust.jpg";
 import advantageImg from "@/assets/advantage-owners.jpg";
 import mobileImg from "@/assets/mobile.jpg";
-import supportAsset from "@/assets/support.jpg.asset.json";
+import supportAsset from "@/assets/support.png.asset.json";
 const supportImg = supportAsset.url;
 import svcFullscan from "@/assets/svc-fullscan.jpg";
 import svcCheckEngine from "@/assets/svc-checkengine.jpg";
