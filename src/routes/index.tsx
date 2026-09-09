@@ -16,8 +16,7 @@ import heroImg from "@/assets/hero-diagnostics.jpg";
 import aboutImg from "@/assets/about-trust.jpg";
 import advantageImg from "@/assets/advantage-owners.jpg";
 import mobileImg from "@/assets/mobile.jpg";
-import supportAsset from "@/assets/support.png.asset.json";
-const supportImg = supportAsset.url;
+const supportImg = "/support.png";
 import svcService from "@/assets/svc-service.jpg";
 import svcTuning from "@/assets/svc-tuning.jpg";
 import svcKeys from "@/assets/svc-keys.jpg";
@@ -25,9 +24,9 @@ import svcBodyworks from "@/assets/svc-bodyworks.jpg";
 import gal1 from "@/assets/gal1.jpg";
 import gal2 from "@/assets/gal2.jpg";
 import gal3 from "@/assets/gal3.jpg";
-import gal4 from "@/assets/gal4.jpg";
-import gal5 from "@/assets/gal5.jpg";
-import gal6 from "@/assets/gal6.jpg";
+import keyProgAsset from "@/assets/key-programming.mp4.asset.json";
+import dpfAsset from "@/assets/dpf-regeneration.mp4.asset.json";
+import lockProgAsset from "@/assets/lock-programming.mp4.asset.json";
 import mazdaModels from "@/assets/mazda-models.png";
 
 export const Route = createFileRoute("/")({
@@ -62,7 +61,14 @@ const advantages = [
 
 const models = ["Mazda 2", "Mazda 3", "Mazda 6", "CX-3", "CX-5", "CX-9"];
 
-const gallery = [gal1, gal2, gal3, gal4, gal5, gal6];
+const gallery: Array<{ type: "image" | "video"; src: string; title?: string }> = [
+  { type: "image", src: gal1 },
+  { type: "image", src: gal2 },
+  { type: "image", src: gal3 },
+  { type: "video", src: keyProgAsset.url, title: "Key Programming" },
+  { type: "video", src: dpfAsset.url, title: "DPF Regeneration" },
+  { type: "video", src: lockProgAsset.url, title: "Lock Programming" },
+];
 
 const testimonials = [
   { name: "J. Mwangi", text: "Maztech diagnosed an i-Stop issue three other garages had missed on my CX-5. Quick, professional and fair pricing.", rating: 5 },
@@ -342,10 +348,17 @@ function Gallery() {
           desc="A glimpse inside Maztech Mazdas serviced, diagnosed and back on the road."
         />
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
-          {gallery.map((src, i) => (
+          {gallery.map((item, i) => (
             <div key={i} className="relative overflow-hidden rounded-2xl group aspect-[4/3]">
-              <img src={src} alt={`Maztech work sample ${i + 1}`} loading="lazy" width={800} height={600} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-              <div className="absolute inset-0 bg-gradient-to-t from-brand-blue-deep/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition" />
+              {item.type === "image" ? (
+                <img src={item.src} alt={`Maztech work sample ${i + 1}`} loading="lazy" width={800} height={600} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              ) : (
+                <video src={item.src} title={item.title} autoPlay loop muted playsInline preload="metadata" className="w-full h-full object-cover" />
+              )}
+              {item.title && (
+                <div className="absolute bottom-0 inset-x-0 bg-black/60 text-white text-sm font-medium text-center py-2">{item.title}</div>
+              )}
+              <div className="absolute inset-0 bg-gradient-to-t from-brand-blue-deep/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition pointer-events-none" />
             </div>
           ))}
         </div>
