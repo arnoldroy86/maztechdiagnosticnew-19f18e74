@@ -78,7 +78,7 @@ function ContactCards() {
     { icon: Phone, title: "Call us", value: "+254 740 570 038", sub: "Mon – Sat, 8am – 6pm", href: "tel:+254740570038" },
     { icon: MessageCircle, title: "WhatsApp", value: "+254 740 570 038", sub: "Fastest response", href: "https://wa.me/254740570038" },
     { icon: Mail, title: "Email us", value: "info@maztech.co.ke", sub: "Reply within 24 hours", href: "mailto:info@maztech.co.ke" },
-    { icon: MapPin, title: "Visit us", value: "Dakar Road", sub: "Industrial Area, Nairobi", href: "https://maps.google.com/?q=Dakar+Road+Industrial+Area+Nairobi" },
+    { icon: MapPin, title: "Visit us", value: "Dakar Road", sub: "Waiyaki Way, Nairobi, Kenya", href: "https://maps.google.com/?q=Waiyaki+Way+Nairobi+Kenya" },
   ];
   return (
     <section className="py-16 lg:py-20">
@@ -154,7 +154,7 @@ function FormAndMap() {
           <div className="rounded-3xl overflow-hidden shadow-elegant border border-border bg-card">
             <iframe
               title="Maztech location"
-              src="https://www.google.com/maps?q=Dakar+Road+Industrial+Area+Nairobi&output=embed"
+              src="https://www.google.com/maps?q=Waiyaki+Way+Nairobi+Kenya&output=embed"
               width="100%"
               height="320"
               loading="lazy"
