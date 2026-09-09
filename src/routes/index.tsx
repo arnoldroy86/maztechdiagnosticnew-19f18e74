@@ -24,9 +24,6 @@ import svcBodyworks from "@/assets/svc-bodyworks.jpg";
 import gal1 from "@/assets/gal1.jpg";
 import gal2 from "@/assets/gal2.jpg";
 import gal3 from "@/assets/gal3.jpg";
-import keyProgAsset from "@/assets/key-programming.mp4.asset.json";
-import dpfAsset from "@/assets/dpf-regeneration.mp4.asset.json";
-import lockProgAsset from "@/assets/lock-programming.mp4.asset.json";
 import mazdaModels from "@/assets/mazda-models.png";
 
 export const Route = createFileRoute("/")({
@@ -65,9 +62,9 @@ const gallery: Array<{ type: "image" | "video"; src: string; title?: string }> =
   { type: "image", src: gal1 },
   { type: "image", src: gal2 },
   { type: "image", src: gal3 },
-  { type: "video", src: keyProgAsset.url, title: "Key Programming" },
-  { type: "video", src: dpfAsset.url, title: "DPF Regeneration" },
-  { type: "video", src: lockProgAsset.url, title: "Lock Programming" },
+  { type: "video", src: "/key-programming.mp4", title: "Key Programming" },
+  { type: "video", src: "/dpf-regeneration.mp4", title: "DPF Regeneration" },
+  { type: "video", src: "/lock-programming.mp4", title: "Lock Programming" },
 ];
 
 const testimonials = [
