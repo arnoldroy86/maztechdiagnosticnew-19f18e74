@@ -421,7 +421,7 @@ function RequestForm() {
             <div className="mt-6 space-y-3 text-sm">
               <div className="flex items-center gap-3"><Phone className="h-4 w-4 text-brand-orange" /> +254 740 570 038</div>
               <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-brand-orange" /> info@maztech.co.ke</div>
-              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-brand-orange" /> Waiyaki Way, Nairobi, Kenya</div>
+              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-brand-orange" /> Mirema Road, Thika Rd, Nairobi</div>
             </div>
           </div>
           <form onSubmit={onSubmit} className="space-y-4">
@@ -513,7 +513,7 @@ function Contacts() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-6">
         {[
           { icon: Phone, title: "Call us", v: "+254 740 570 038", href: "tel:+254740570038" },
-          { icon: MapPin, title: "Visit us", v: "Waiyaki Way, Nairobi, Kenya", href: "https://maps.google.com/?q=Waiyaki+Way+Nairobi+Kenya" },
+          { icon: MapPin, title: "Visit us", v: "Mirema Road, Thika Rd, Nairobi", href: "https://maps.google.com/?q=Mirema+Road+Thika+Road+Nairobi" },
           { icon: Mail, title: "Email us", v: "info@maztech.co.ke", href: "mailto:info@maztech.co.ke" },
         ].map((c) => {
           const Icon = c.icon;
@@ -569,7 +569,7 @@ function Footer() {
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li>+254 740 570 038</li>
             <li>info@maztech.co.ke</li>
-            <li>Waiyaki Way,<br />Nairobi, Kenya</li>
+            <li>Mirema Road, Thika Rd,<br />Nairobi, Kenya</li>
           </ul>
         </div>
       </div>
