@@ -569,7 +569,7 @@ function Footer() {
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li>+254 740 570 038</li>
             <li>info@maztech.co.ke</li>
-            <li>Nairobi, Kenya,<br />Nairobi, Kenya</li>
+            <li>Mirema Road, Thika Rd,<br />Nairobi, Kenya</li>
           </ul>
         </div>
       </div>
