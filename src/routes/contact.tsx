@@ -78,7 +78,7 @@ function ContactCards() {
     { icon: Phone, title: "Call us", value: "+254 740 570 038", sub: "Mon – Sat, 8am – 6pm", href: "tel:+254740570038" },
     { icon: MessageCircle, title: "WhatsApp", value: "+254 740 570 038", sub: "Fastest response", href: "https://wa.me/254740570038" },
     { icon: Mail, title: "Email us", value: "info@maztech.co.ke", sub: "Reply within 24 hours", href: "mailto:info@maztech.co.ke" },
-    { icon: MapPin, title: "Visit us", value: "Waiyaki Way", sub: "Nairobi, Kenya", href: "https://maps.google.com/?q=Mirema+Road+Thika+Road+Nairobi" },
+    { icon: MapPin, title: "Visit us", value: "Mirema Road, Thika Rd", sub: "Nairobi, Kenya", href: "https://maps.google.com/?q=Mirema+Road+Thika+Road+Nairobi" },
   ];
   return (
     <section className="py-16 lg:py-20">
