@@ -145,7 +145,7 @@ export function BotimCall() {
     <div className="mt-12 bg-black text-white p-8 lg:p-10 grid lg:grid-cols-[1fr_auto] gap-6 items-center">
       <div>
         <h3 className="font-display font-extrabold uppercase text-2xl lg:text-3xl">Call for free (UAE) with Botim App</h3>
-        <p className="mt-2 text-white/70">Calling from the UAE? Download the Botim app and call MAZTECH on {PHONE}.</p>
+        <p className="mt-2 text-white/70">Calling from Kenya? Download the Botim app and call MAZTECH in the UAE on {PHONE}.</p>
       </div>
       <div className="flex flex-wrap gap-3">
         <Btn href={BOTIM_IOS} v="light">Download for iPhone</Btn>
