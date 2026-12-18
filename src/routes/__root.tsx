@@ -10,6 +10,16 @@ import {
 
 import appCss from "../styles.css?url";
 
+const LD = {
+  "@context": "https://schema.org",
+  "@type": "AutoPartsStore",
+  name: "MAZTECH",
+  description: "Dubai-based supplier of Mazda replacement engines and gearboxes serving Kenya.",
+  telephone: "+971567555342",
+  address: { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
+  areaServed: ["Kenya", "United Arab Emirates"],
+};
+
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -72,26 +82,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Maztech — Mazda Precision Diagnostics & Repairs" },
-      { name: "description", content: "Maztech delivers expert Mazda diagnostics, DPF regeneration, coding and mobile car services across Nairobi, Kenya." },
-      { name: "author", content: "Maztech" },
-      { property: "og:title", content: "Maztech — Mazda Precision Diagnostics & Repairs" },
-      { property: "og:description", content: "Maztech delivers expert Mazda diagnostics, DPF regeneration, coding and mobile car services across Nairobi, Kenya." },
-      { property: "og:type", content: "website" },
+      { title: "Mazda Engines in Kenya | MAZTECH, Dubai-Based Mazda Engine & Gearbox Supplier" },
+      { name: "description", content: "MAZTECH supplies Mazda replacement engines and gearboxes from Dubai to Kenya. Enquire on WhatsApp." },
+      { name: "author", content: "MAZTECH" },
+      { property: "og:site_name", content: "MAZTECH" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
-      { name: "twitter:title", content: "Maztech — Mazda Precision Diagnostics & Repairs" },
-      { name: "twitter:description", content: "Maztech delivers expert Mazda diagnostics, DPF regeneration, coding and mobile car services across Nairobi, Kenya." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8541f04a-125e-4562-ab9e-274db0bf642f/id-preview-ccd64911--dbc46327-bcd3-4715-b57b-69b653cb04cd.lovable.app-1779010397498.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8541f04a-125e-4562-ab9e-274db0bf642f/id-preview-ccd64911--dbc46327-bcd3-4715-b57b-69b653cb04cd.lovable.app-1779010397498.png" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" },
+      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" },
       { rel: "stylesheet", href: appCss },
       { rel: "icon", type: "image/png", href: "/favicon.png" },
     ],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(LD) }],
   }),
   shellComponent: RootShell,
   component: RootComponent,
