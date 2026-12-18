@@ -68,7 +68,7 @@ export function Header() {
 }
 
 const fields: [string, string, boolean?][] = [
-  ["name", "Full Name", true], ["whatsapp", "WhatsApp Number", true], ["email", "Email Address"],
+  ["name", "Full Name", true], ["whatsapp", "Phone Number (WhatsApp)", true], ["email", "Email Address"],
   ["model", "Mazda Model", true], ["year", "Manufacturing Year"], ["capacity", "Engine Capacity"], ["chassis", "Chassis Number"],
 ];
 const cls = "w-full h-12 px-4 bg-white border border-border focus:outline-none focus:border-black";
