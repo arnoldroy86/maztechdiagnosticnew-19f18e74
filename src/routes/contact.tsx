@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { EnquiryForm, Footer, H, Header, Sec, WhatsAppFloat } from "@/components/Layout";
+import { BotimCall, EnquiryForm, Footer, H, Header, Sec, WhatsAppFloat } from "@/components/Layout";
 import { PHONE, WA_DEFAULT } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
@@ -25,6 +25,7 @@ export const Route = createFileRoute("/contact")({
             </div>
             <EnquiryForm />
           </div>
+        <BotimCall />
         </Sec>
       </main>
       <Footer />

@@ -43,3 +43,6 @@ export function pageFor(slug: string) {
       }
     : null;
 }
+
+export const BOTIM_IOS = "https://apps.apple.com/ae/app/id1263036818";
+export const BOTIM_ANDROID = "https://play.google.com/store/apps/details?id=im.thebot.messenger";

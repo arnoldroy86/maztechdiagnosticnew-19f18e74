@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useRef } from "react";
 import { ChevronLeft, ChevronRight, Plus, ShieldCheck, Ship, Tag, Wrench } from "lucide-react";
-import { Btn, EnquiryForm, Footer, H, Header, Photo, Sec, WhatsAppFloat } from "@/components/Layout";
+import { Btn, BotimCall, EnquiryForm, Footer, H, Header, Photo, Sec, WhatsAppFloat } from "@/components/Layout";
 import heroImg from "@/assets/hero-mazda.jpg";
 import { gearboxes, wa, WA_DEFAULT } from "@/lib/site";
 
@@ -195,6 +195,7 @@ function Home() {
             <div><H>Let's find the right part for your Mazda</H><p className="font-bold">MAZTECH</p><p>Dubai, Sharjah, United Arab Emirates</p><p className="mt-4">Phone (UAE): <a className="underline" href="tel:+971567555342">+971 56 755 5342</a></p><p className="mt-1">Phone (Kenya): <a className="underline" href="tel:+254740570038">+254 740 570 038</a></p><p className="mt-1">WhatsApp: <a className="underline" href={WA_DEFAULT}>+971 56 755 5342</a></p><p className="mt-1">Email: <a className="underline" href="mailto:info@maztech.co.ke">info@maztech.co.ke</a></p></div>
             <EnquiryForm />
           </div>
+        <BotimCall />
         </Sec>
       </main>
       <Footer />
