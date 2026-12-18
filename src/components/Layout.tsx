@@ -48,7 +48,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-border">
       <div className="max-w-7xl mx-auto px-5 lg:px-8 h-16 flex items-center justify-between gap-6">
-        <a href="/" className="font-display font-extrabold text-2xl tracking-[0.18em]">MAZTECH</a>
+        <a href="/" aria-label="MAZTECH home"><img src="/maztech-logo-dark.png" alt="MAZTECH" width={445} height={90} className="h-9 sm:h-10 w-auto" /></a>
         <nav aria-label="Main" className="hidden lg:flex gap-7 text-sm font-medium">
           {nav.map(([l, h]) => <a key={l} href={h} className="hover:opacity-60 transition">{l}</a>)}
         </nav>
@@ -115,7 +115,7 @@ export function Footer() {
     <footer className="bg-black text-white">
       <div className="max-w-7xl mx-auto px-5 lg:px-8 py-16 grid md:grid-cols-4 gap-10">
         <div>
-          <div className="font-display font-extrabold text-2xl tracking-[0.18em]">MAZTECH</div>
+          <img src="/maztech-logo-white.png" alt="MAZTECH" width={445} height={90} className="h-10 w-auto" />
           <p className="mt-3 text-sm text-white/70">Specialist Mazda Engines &amp; Gearboxes Supplier.</p>
         </div>
         <div><h3 className="font-semibold mb-3">Quick Links</h3><div className={col}>
