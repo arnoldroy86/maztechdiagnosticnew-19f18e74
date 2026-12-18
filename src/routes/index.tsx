@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useRef, useState } from "react";
-import { ArrowRight, ChevronLeft, ChevronRight, Plus, ShieldCheck, Ship, Tag, Wrench } from "lucide-react";
+import { useRef } from "react";
+import { ChevronLeft, ChevronRight, Plus, ShieldCheck, Ship, Tag, Wrench } from "lucide-react";
 import { Btn, EnquiryForm, Footer, H, Header, Photo, Sec, WhatsAppFloat } from "@/components/Layout";
 import heroImg from "@/assets/hero-mazda.jpg";
-import { gearboxes, landing, models, slugOf, wa, WA_DEFAULT } from "@/lib/site";
+import { gearboxes, wa, WA_DEFAULT } from "@/lib/site";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -16,6 +16,8 @@ export const Route = createFileRoute("/")({
   }),
   component: Home,
 });
+
+const TEAM_IMG: string | undefined = undefined; // set to your team photo
 
 const trust = [
   ["Mazda Specialists", "Specialising exclusively in Mazda replacement engines and transmissions."],
@@ -42,7 +44,6 @@ const faqs = [
 ];
 
 function Home() {
-  const [all, setAll] = useState(false);
   const slider = useRef<HTMLDivElement>(null);
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -61,7 +62,7 @@ function Home() {
                 {["Mazda Vehicle Specialists", "Dubai-Based Supply", "Shipping to Kenya"].map((t) => <li key={t}>— {t}</li>)}
               </ul>
             </div>
-            <img src={heroImg} alt="Mazda SKYACTIV-G replacement engine" width={1280} height={960} fetchPriority="high" className="w-full h-auto" />
+            <img src={heroImg} alt="Mazda SKYACTIV-G replacement engine" width={1280} height={960} fetchPriority="high" className="w-full h-auto rounded-3xl" />
           </div>
         </section>
 
@@ -88,28 +89,19 @@ function Home() {
           </div>
         </Sec>
 
-        <Sec id="models">
-          <H p="From compact city cars to family SUVs and pickups, Maztech helps you find replacement engines and gearboxes for a wide range of Mazda vehicles. Models listed are enquiry categories, not confirmation of current stock.">We Specialise in Mazda</H>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
-            {(all ? models : models.slice(0, 12)).map((m) => (
-              <article key={m.name} className="bg-white border border-border p-5 flex flex-col justify-between gap-6 hover:border-black transition-colors">
-                <h3 className="font-display font-bold text-xl">{m.name}</h3>
-                <div className="flex items-center justify-between text-xs font-bold tracking-widest uppercase">
-                  <a className="hover:opacity-60" href={wa(`Hello Maztech, I am enquiring about an engine or gearbox for a ${m.name}.`)} target="_blank" rel="noopener noreferrer">Enquire Now</a>
-                  {landing.includes(m.name) && <a href={`/${slugOf(m.name)}`} aria-label={`${m.name} engines`}><ArrowRight className="h-4 w-4" /></a>}
-                </div>
-              </article>
-            ))}
-          </div>
-          {!all && <div className="mt-10 text-center"><button onClick={() => setAll(true)} className="h-12 px-7 bg-black text-white text-xs font-bold tracking-widest uppercase hover:bg-neutral-600 transition-colors">View All Mazda Models</button></div>}
-        </Sec>
-
         <Sec id="about" dark>
           <H>Your Trusted Mazda Engine &amp; Gearbox Supplier</H>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {why.map(([Icon, t, d], i) => (
               <div key={t} className="border-t border-white/30 pt-6"><Icon className="h-7 w-7" /><div className="mt-4 text-sm opacity-50">0{i + 1}</div><h3 className="font-display font-bold uppercase">{t}</h3><p className="mt-2 text-sm text-white/70">{d}</p></div>
             ))}
+          </div>
+        <div className="mt-16 grid lg:grid-cols-[1fr_1.4fr] gap-10 items-center">
+            <div>
+              <h3 className="font-display font-extrabold uppercase text-2xl lg:text-3xl">Meet the MAZTECH team</h3>
+              <p className="mt-3 text-white/70">The people behind your Mazda engine and gearbox enquiries.</p>
+            </div>
+            <div className="aspect-[16/10] overflow-hidden rounded-3xl"><Photo src={TEAM_IMG} label="MAZTECH team" /></div>
           </div>
         </Sec>
 
@@ -200,7 +192,7 @@ function Home() {
 
         <Sec id="contact">
           <div className="grid lg:grid-cols-[1fr_1.6fr] gap-12">
-            <div><H>Let's find the right part for your Mazda</H><p className="font-bold">MAZTECH</p><p>Dubai, Sharjah, United Arab Emirates</p><p className="mt-4">Phone: <a className="underline" href="tel:+971567555342">+971 56 755 5342</a></p><p className="mt-1">WhatsApp: <a className="underline" href={WA_DEFAULT}>+971 56 755 5342</a></p></div>
+            <div><H>Let's find the right part for your Mazda</H><p className="font-bold">MAZTECH</p><p>Dubai, Sharjah, United Arab Emirates</p><p className="mt-4">Phone: <a className="underline" href="tel:+971567555342">+971 56 755 5342</a></p><p className="mt-1">WhatsApp: <a className="underline" href={WA_DEFAULT}>+971 56 755 5342</a></p><p className="mt-1">Email: <a className="underline" href="mailto:info@maztech.co.ke">info@maztech.co.ke</a></p></div>
             <EnquiryForm />
           </div>
         </Sec>
