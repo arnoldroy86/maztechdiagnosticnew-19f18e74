@@ -123,7 +123,7 @@ export function Footer() {
         <div><h3 className="font-semibold mb-3">Products</h3><div className={col}>
           <a href="/#engines">Mazda Replacement Engines</a><a href="/mazda-gearboxes">Mazda Automatic Gearboxes</a><a href="/mazda-gearboxes">Mazda Manual Gearboxes</a></div></div>
         <div><h3 className="font-semibold mb-3">Service Area</h3><div className={col}>
-          <span>Dubai, Sharjah, UAE</span><span>Kenya</span><a href="tel:+971567555342">{PHONE}</a><a href="mailto:info@maztech.co.ke">info@maztech.co.ke</a></div></div>
+          <span>Dubai, Sharjah, UAE</span><span>Kenya</span><a href="tel:+971567555342">{PHONE} (UAE)</a><a href="tel:+254740570038">+254 740 570 038 (Kenya)</a><a href="mailto:info@maztech.co.ke">info@maztech.co.ke</a></div></div>
       </div>
       <div className="border-t border-white/15 py-5 text-center text-xs text-white/60">© 2026 MAZTECH. All Rights Reserved.</div>
     </footer>

@@ -18,7 +18,8 @@ export const Route = createFileRoute("/contact")({
             <div>
               <H>Let's find the right part for your Mazda</H>
               <p className="font-bold">MAZTECH</p><p>Dubai, Sharjah, United Arab Emirates</p>
-              <p className="mt-4">Phone: <a className="underline" href="tel:+971567555342">{PHONE}</a></p>
+              <p className="mt-4">Phone (UAE): <a className="underline" href="tel:+971567555342">{PHONE}</a></p>
+              <p className="mt-1">Phone (Kenya): <a className="underline" href="tel:+254740570038">+254 740 570 038</a></p>
               <p className="mt-1">WhatsApp: <a className="underline" href={WA_DEFAULT}>{PHONE}</a></p>
               <p className="mt-1">Email: <a className="underline" href="mailto:info@maztech.co.ke">info@maztech.co.ke</a></p>
             </div>

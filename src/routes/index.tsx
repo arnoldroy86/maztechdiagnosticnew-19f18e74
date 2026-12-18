@@ -192,7 +192,7 @@ function Home() {
 
         <Sec id="contact">
           <div className="grid lg:grid-cols-[1fr_1.6fr] gap-12">
-            <div><H>Let's find the right part for your Mazda</H><p className="font-bold">MAZTECH</p><p>Dubai, Sharjah, United Arab Emirates</p><p className="mt-4">Phone: <a className="underline" href="tel:+971567555342">+971 56 755 5342</a></p><p className="mt-1">WhatsApp: <a className="underline" href={WA_DEFAULT}>+971 56 755 5342</a></p><p className="mt-1">Email: <a className="underline" href="mailto:info@maztech.co.ke">info@maztech.co.ke</a></p></div>
+            <div><H>Let's find the right part for your Mazda</H><p className="font-bold">MAZTECH</p><p>Dubai, Sharjah, United Arab Emirates</p><p className="mt-4">Phone (UAE): <a className="underline" href="tel:+971567555342">+971 56 755 5342</a></p><p className="mt-1">Phone (Kenya): <a className="underline" href="tel:+254740570038">+254 740 570 038</a></p><p className="mt-1">WhatsApp: <a className="underline" href={WA_DEFAULT}>+971 56 755 5342</a></p><p className="mt-1">Email: <a className="underline" href="mailto:info@maztech.co.ke">info@maztech.co.ke</a></p></div>
             <EnquiryForm />
           </div>
         </Sec>

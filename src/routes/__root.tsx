@@ -15,7 +15,7 @@ const LD = {
   "@type": "AutoPartsStore",
   name: "MAZTECH",
   description: "Dubai-based supplier of Mazda replacement engines and gearboxes serving Kenya.",
-  telephone: "+971567555342",
+  telephone: ["+971567555342", "+254740570038"],
   email: "info@maztech.co.ke",
   address: { "@type": "PostalAddress", addressLocality: "Dubai, Sharjah", addressCountry: "AE" },
   areaServed: ["Kenya", "United Arab Emirates"],
