@@ -91,16 +91,11 @@ function Home() {
           <H p="From compact city cars to family SUVs and pickups, Maztech helps you find replacement engines and gearboxes for a wide range of Mazda vehicles. Models listed are enquiry categories, not confirmation of current stock.">We Specialise in Mazda</H>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
             {(all ? models : models.slice(0, 12)).map((m) => (
-              <article key={m.name} className="group bg-white border border-border">
-                <div className="aspect-[4/3] overflow-hidden"><div className="h-full group-hover:scale-105 transition-transform duration-500"><Photo label={m.name} /></div></div>
-                <div className="p-4">
-                  <div className="text-[11px] uppercase tracking-widest opacity-50">{m.cat}</div>
-                  <h3 className="font-display font-bold text-lg">{m.name}</h3>
-                  <p className="mt-1 text-sm opacity-70 hidden sm:block">{m.blurb}</p>
-                  <div className="mt-4 flex items-center justify-between text-xs font-bold tracking-widest uppercase">
-                    <a className="hover:opacity-60" href={wa(`Hello Maztech, I am enquiring about an engine or gearbox for a ${m.name}.`)} target="_blank" rel="noopener noreferrer">Enquire Now</a>
-                    {landing.includes(m.name) && <a href={`/${slugOf(m.name)}`} aria-label={`${m.name} engines`}><ArrowRight className="h-4 w-4" /></a>}
-                  </div>
+              <article key={m.name} className="bg-white border border-border p-5 flex flex-col justify-between gap-6 hover:border-black transition-colors">
+                <h3 className="font-display font-bold text-xl">{m.name}</h3>
+                <div className="flex items-center justify-between text-xs font-bold tracking-widest uppercase">
+                  <a className="hover:opacity-60" href={wa(`Hello Maztech, I am enquiring about an engine or gearbox for a ${m.name}.`)} target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                  {landing.includes(m.name) && <a href={`/${slugOf(m.name)}`} aria-label={`${m.name} engines`}><ArrowRight className="h-4 w-4" /></a>}
                 </div>
               </article>
             ))}
@@ -204,7 +199,7 @@ function Home() {
 
         <Sec id="contact">
           <div className="grid lg:grid-cols-[1fr_1.6fr] gap-12">
-            <div><H>Let's find the right part for your Mazda</H><p className="font-bold">MAZTECH</p><p>Dubai, United Arab Emirates</p><p className="mt-4">WhatsApp: <a className="underline" href={WA_DEFAULT}>+971 56 755 5342</a></p></div>
+            <div><H>Let's find the right part for your Mazda</H><p className="font-bold">MAZTECH</p><p>Dubai, Sharjah, United Arab Emirates</p><p className="mt-4">Phone: <a className="underline" href="tel:+971567555342">+971 56 755 5342</a></p><p className="mt-1">WhatsApp: <a className="underline" href={WA_DEFAULT}>+971 56 755 5342</a></p></div>
             <EnquiryForm />
           </div>
         </Sec>
