@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useRef, useState } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight, Plus, ShieldCheck, Ship, Tag, Wrench } from "lucide-react";
 import { Btn, EnquiryForm, Footer, H, Header, Photo, Sec, WhatsAppFloat } from "@/components/Layout";
+import heroImg from "@/assets/hero-mazda.jpg";
 import { gearboxes, landing, models, slugOf, wa, WA_DEFAULT } from "@/lib/site";
 
 export const Route = createFileRoute("/")({
@@ -15,8 +16,6 @@ export const Route = createFileRoute("/")({
   }),
   component: Home,
 });
-
-const HERO_IMG: string | undefined = undefined; // set to a licensed Mazda engine/vehicle photo
 
 const trust = [
   ["Mazda Specialists", "Specialising exclusively in Mazda replacement engines and transmissions."],
@@ -50,9 +49,10 @@ function Home() {
       <Header />
       <main>
         <section className="relative bg-black text-white overflow-hidden">
-          {HERO_IMG && <img src={HERO_IMG} alt="Mazda engine" className="absolute inset-0 h-full w-full object-cover opacity-40" />}
+          <img src={heroImg} alt="Mechanic inspecting a Mazda engine" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-right" />
+          <div className="absolute inset-0 bg-black/65 lg:bg-gradient-to-r lg:from-black lg:via-black/75 lg:to-black/10" />
           <div className="relative max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-36">
-            <h1 className="font-display font-extrabold text-5xl sm:text-6xl lg:text-8xl leading-[0.95]">THE RIGHT MAZDA ENGINE.<br />THE RIGHT FIT.</h1>
+            <h1 className="font-display font-extrabold text-4xl sm:text-5xl lg:text-7xl leading-[1]">THE RIGHT MAZDA ENGINE.<br />THE RIGHT FIT.</h1>
             <p className="mt-8 max-w-2xl text-lg text-white/75">Premium replacement Mazda engines and gearboxes supplied from Dubai to Kenya. Find the right replacement for your Mazda with expert assistance and international shipping.</p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Btn href={wa("Hello Maztech, I am looking for a Mazda engine.")} v="light">Find Your Mazda Engine</Btn>
