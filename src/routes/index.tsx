@@ -48,19 +48,20 @@ function Home() {
     <div className="min-h-screen bg-background text-foreground">
       <Header />
       <main>
-        <section className="relative bg-black text-white overflow-hidden">
-          <img src={heroImg} alt="Mechanic inspecting a Mazda engine" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-right" />
-          <div className="absolute inset-0 bg-black/65 lg:bg-gradient-to-r lg:from-black lg:via-black/75 lg:to-black/10" />
-          <div className="relative max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-36">
-            <h1 className="font-display font-extrabold text-4xl sm:text-5xl lg:text-7xl leading-[1]">THE RIGHT MAZDA ENGINE.<br />THE RIGHT FIT.</h1>
-            <p className="mt-8 max-w-2xl text-lg text-white/75">Premium replacement Mazda engines and gearboxes supplied from Dubai to Kenya. Find the right replacement for your Mazda with expert assistance and international shipping.</p>
-            <div className="mt-10 flex flex-wrap gap-4">
-              <Btn href={wa("Hello Maztech, I am looking for a Mazda engine.")} v="light">Find Your Mazda Engine</Btn>
-              <Btn href="/mazda-gearboxes" v="line">Explore Gearboxes</Btn>
+        <section className="bg-black text-white">
+          <div className="max-w-7xl mx-auto px-5 lg:px-8 py-14 lg:py-24 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+            <div>
+              <h1 className="font-display font-extrabold text-4xl sm:text-5xl leading-[1.05]">THE RIGHT MAZDA ENGINE.<br />THE RIGHT FIT.</h1>
+              <p className="mt-6 max-w-xl text-lg text-white/75">Premium replacement Mazda engines and gearboxes supplied from Dubai to Kenya. Find the right replacement for your Mazda with expert assistance and international shipping.</p>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <Btn href={wa("Hello Maztech, I am looking for a Mazda engine.")} v="light">Find Your Mazda Engine</Btn>
+                <Btn href="/mazda-gearboxes" v="line">Explore Gearboxes</Btn>
+              </div>
+              <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-xs uppercase tracking-widest text-white/70">
+                {["Mazda Vehicle Specialists", "Dubai-Based Supply", "Shipping to Kenya"].map((t) => <li key={t}>— {t}</li>)}
+              </ul>
             </div>
-            <ul className="mt-14 flex flex-wrap gap-x-10 gap-y-3 text-sm uppercase tracking-widest text-white/70">
-              {["Mazda Vehicle Specialists", "Dubai-Based Supply", "Shipping to Kenya"].map((t) => <li key={t}>— {t}</li>)}
-            </ul>
+            <img src={heroImg} alt="Mazda SKYACTIV-G replacement engine" width={1280} height={960} fetchPriority="high" className="w-full h-auto" />
           </div>
         </section>
 
